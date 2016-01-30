@@ -1,0 +1,5 @@
+= MariaDB Connector/C Documentation
+
+* [[preface|Preface]]
+* [[installation|Installation and Configuration]]
+* [[mariadb_cc_api| MariaDB Connector/C API]]
