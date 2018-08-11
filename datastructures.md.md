@@ -80,7 +80,7 @@ The `MYSQL_BIND` structure is used to provide parameters for prepared statements
 |`my_bool`|`is_null_value`|Used if value is NULL
 
 
-## MYSQL_TIME
+## <a name="struct_mysql_time></a> MYSQL_TIME
 The `MYSQL_TIME` structure is used for date and time values in prepared statements. It has the following members:
 
 | Type | Member | Description |
