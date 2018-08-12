@@ -4,31 +4,33 @@
 This page describes the public data structures used by MariaDB Connector/C.
 
 ## MYSQL
-The `MYSQL` structure represents one database connection and is used by most of MariaDB Connector/C's API functions. The `MYSQL` structure needs to be allocated and initialized by the [mysql_init](mysql_init) API function. It will be released by the [mysql_close](mysql_close) function.
+The `MYSQL` structure represents one database connection and is used by most of MariaDB Connector/C's API functions. The `MYSQL` structure needs to be allocated and initialized by the [mysql_init()](mysql_init) API function. It will be released by the [mysql_close()](mysql_close) function.
 
->The ```MYSQL``` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
+**Warning:**\
+The ```MYSQL``` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
 
 ## MYSQL_RES
 The `MYSQL_RES` structure represents a result set which contains data and metadata information. It will be returned by the [mysql_use_result()](mysql_use_result) or [mysql_store_result](mysql_store_result) API functions and needs to be released by [mysql_free_result()](mysql_free_result).
 
->The ```MYSQL_RES``` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
+**Warning**:\
+The ```MYSQL_RES``` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
 
 ## MYSQL_ROW
 ```MYSQL_ROW``` represents an array of character pointers, pointing to the columns of the actual data row.
 Data will be received by the [mysql_fetch_row()](mysql_fetch_row) function. The size of the array is the number of columns for the current row, which can be determined by [mysql_field_count()](mysql_field_count) API function.
 
-<aside class="warning">
+**Warning:**\
 After freeing the result set with [mysql_free_result()](mysql_free_result) `MYSQL_ROW` becomes invalid. 
-</aside>
+
 
 ## MYSQL_STMT
 
 The ```MYSQL_STMT``` structure represents a prepared statement handle and is used by MariaDB Connector/C's prepared statement API functions. The MYSQL_STMT structure needs to be allocated and initialized by the [mysql_stmt_init](mysql_stmt_init) function and needs to be released by the [mysql_stmt_close()](mysql_stmt_close) function.
 
->The `MYSQL_STMT` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
+**Warning:**\
+The `MYSQL_STMT` structure should be considered as opaque; copying or changing values of its members might produce unexpected results, errors or program crashes.
 
-
-## MYSQL_FIELD
+## <a name="struct_mysql_field"></a>MYSQL_FIELD
 The `MYSQL_FIELD` structure describes the metadata of a column. It can be obtained by the [mysql_fetch_field()](mysql_fetch_field) function.
 
 It has the following members:
@@ -55,7 +57,7 @@ It has the following members:
 |`unsigned int`|`decinals`|Number of decimals
 |`enum enum_field_types`|`type`|Field type
 
-## MYSQL_BIND
+## <a name="struct_mysql_bind"></a> MYSQL_BIND
 The `MYSQL_BIND` structure is used to provide parameters for prepared statements or to receive output column value from prepared statements.
 
 | Type | Member | Description |
