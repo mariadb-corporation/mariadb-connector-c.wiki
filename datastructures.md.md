@@ -17,7 +17,9 @@ The `MYSQL_RES` structure represents a result set which contains data and metada
 ```MYSQL_ROW``` represents an array of character pointers, pointing to the columns of the actual data row.
 Data will be received by the [mysql_fetch_row()](mysql_fetch_row) function. The size of the array is the number of columns for the current row, which can be determined by [mysql_field_count()](mysql_field_count) API function.
 
->After freeing the result set with [mysql_free_result()](mysql_free_result) `MYSQL_ROW` becomes invalid. 
+<aside class="warning">
+After freeing the result set with [mysql_free_result()](mysql_free_result) `MYSQL_ROW` becomes invalid. 
+</aside>
 
 ## MYSQL_STMT
 
