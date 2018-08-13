@@ -22,7 +22,7 @@ Establishes a connection to a database server.
 * mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
 
 ### Parameter
-* `mysql` - a mysql handle, which was previously allocated by [mysql_init](mysql_init)
+* `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init)
 * `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol.
 * `user` - the user name.
 * `passwd` - If provided or NULL, the server will attempt to authenticate the user against those user records which have no password only. This allows one username to be used with different permissions (depending on if a password as provided or not).
