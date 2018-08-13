@@ -19,7 +19,7 @@ Establishes a connection to a database server.
 **Note:**
 * The password doesn't need to be encrypted before executing mysql_real_connect(). This will be handled in the client server protocol.
 * The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
-* mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv](mysql_optionsv).
+* mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
 
 ### Parameter
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init](mysql_init)
