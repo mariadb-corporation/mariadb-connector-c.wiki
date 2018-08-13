@@ -21,7 +21,7 @@ Establishes a connection to a database server.
 * The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
 
 ### Parameter
-* `mysql` - a mysql handle, which was previously allocated by [mysl_init](mysql_init)
+* `mysql` - a mysql handle, which was previously allocated by [mysql_init](mysql_init)
 * `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol.
 * `user` - the user name.
 * `passwd` - If provided or NULL, the server will attempt to authenticate the user against those user records which have no password only. This allows one username to be used with different permissions (depending on if a password as provided or not).
