@@ -21,5 +21,5 @@ The function will return an error, if the option `MYSQL_OPT_RECONNECT` wasn't se
 `mariadb_reconnect()` was added in MariaDB Connector/C 3.0
 
 ## See also
-* [mysql_real_connect()](mysql_real_connect]
+* [mysql_real_connect()](mysql_real_connect)
 * [mysql_optionsv()](mysql_optionsv)
