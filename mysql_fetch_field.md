@@ -1,4 +1,4 @@
-##Name
+## Name
 mysql_fetch_field - Returns the definition of one column of a result set
 
 ## Synopsis
