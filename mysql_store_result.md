@@ -21,6 +21,7 @@ Returns a buffered resultset from the last executed query.
 ### Return value
 Returns a buffered result set or NULL in case an error occured or if the query didn't return data (e.g. when executing an INSERT, UPDATE, DELETE or REPLACE statement).
 ## See also
+* [mysql_free_result()](mysql_free_result)
 * [mysql_use_result()](mysql_use_result)
 * [mysql_real_query()](mysql_real_query)
 * [mysql_field_count()](mysql_field_count)
