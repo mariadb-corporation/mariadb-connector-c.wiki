@@ -20,5 +20,5 @@ Frees the memory associated with a result set. Returns void.
 
 ## See also
 * [mysql_store_result()](mysql_store_result)
-* [mysql_use_result()](mysql_use_result):w
+* [mysql_use_result()](mysql_use_result)
 
