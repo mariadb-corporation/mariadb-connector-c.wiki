@@ -1,0 +1,7 @@
+- [Building and Installing](./install.md)
+- [Data Structures](./datastructures.md)
+- [Types and Definitions](./types.md)
+- [API Reference](./api.md)
+- [Asynchronous (non blocking) API](async.md)
+- [Prepared Statement API reference](./ps.md)
+- [Replication/Binlog API reference](./rpl.md)
