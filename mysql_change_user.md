@@ -27,7 +27,7 @@ In order to successfully change users a valid username and password parameters m
 * To prevent denial of service and brute-force attacks the server will block the connection if `mysql_change_user()` failed three times in a row
 
 ## Return value
-Returns zero on success, nonzero if an error occured.
+Returns zero on success, nonzero if an error occurred.
 
 ## See also
 * [mysql_real_connect](mysql_real_connect)
