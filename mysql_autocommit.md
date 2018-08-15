@@ -41,10 +41,12 @@ static int test_autocommit(MYSQL *mysql)
   int rc;
   unsigned int server_status;
   
+  /* Turn autocommit off */
   rc= mysql_autocommit(mysql, 0);
   if (rc)
     return rc; /* Error */
 
+  /* If autocommit = 0 succeeded, the last OK packet updated the server status */
   rc= mariadb_get_infov(mysql, MARIADB_CONNECTION_SERVER_STATUS, &server_status);
   if (rc)
     return rc; /* Error */
