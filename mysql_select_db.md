@@ -62,3 +62,6 @@ static int set_default_db(MYSQL *mysql)
   printf("Default database: %s", default_db);
   return 0;
 }
+
+## See also
+[mysql_real_connect](mysql_real_connect)
