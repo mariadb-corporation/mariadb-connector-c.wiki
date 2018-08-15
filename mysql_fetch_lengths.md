@@ -18,9 +18,9 @@ The `mysql_fetch_lengths()` function returns an array containing the lengths of 
 ### Notes
 `mysql_fetch_lengths()` is valid only for the current row of the result set. It returns `NULL` if you call it before calling [mysql_fetch_row()](mysql_fetch_row) or after retrieving all rows in the result.
 
-
 ## Return value
-An array of unsigned long values .  the array size can be determined by the number of fields in current result set.
+An array of unsigned long values . The size of the array can be determined by the number of fields in current result set.
+
 ## See also
 
 * [mysql_field_count()](mysql_field_count)
