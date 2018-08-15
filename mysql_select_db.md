@@ -9,9 +9,6 @@ int mysql_select_db(MYSQL * mysql,
                     const char * db);
 ```
 
-* `mysql` - a mysql handle, which was previously allocated by [[mysql_init|mysql_init()]] or [[mysql_real_connect|mysql_real_connect()]].
-* `db` - the default database name
-
 ## Description
 Selects a database as default. Returns zero on success, non-zero on failure
 
