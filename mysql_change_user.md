@@ -30,5 +30,5 @@ In order to successfully change users a valid username and password parameters m
 Returns zero on success, nonzero if an error occurred.
 
 ## See also
-* [mysql_real_connect](mysql_real_connect)
-* [mysql_select_db](mysql_select_db)
+* [mysql_real_connect()](mysql_real_connect)
+* [mysql_select_db()](mysql_select_db)
