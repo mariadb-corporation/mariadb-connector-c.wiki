@@ -18,6 +18,8 @@ This function serves an identical purpose to the [mysql_fetch_field()](mysql_fet
 ### Notes
 The total number of fields can be obtained by [mysql_field_count()](mysql_field_count).
 
+## Return value
+an array of type `MYSQL_FIELD`.
 
 ## See also
 * [mysql_fetch_field()](mysql_fetch_field)
