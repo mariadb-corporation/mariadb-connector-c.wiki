@@ -61,4 +61,4 @@ static int set_default_db(MYSQL *mysql)
 }
 ```
 ## See also
-[mysql_real_connect](mysql_real_connect)
+[mysql_real_connect()](mysql_real_connect)
