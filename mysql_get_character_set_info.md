@@ -14,7 +14,7 @@ void mysql_get_character_set_info(MYSQL * mysql,
 Returns information about the current default character set for the specified connection.
 
 ### Parameters
-* `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init) or [mysql_real_connect()](mysql_real_connect).
+* `mysql` - a connection identifier, which was previously allocated by [mysql_init()](mysql_init) and connected by [mysql_real_connect()](mysql_real_connect).
 * `charset`  - a pointer to a `MY_CHARSET_INFO` structure, in which the information will be copied.
 
 ### Notes
