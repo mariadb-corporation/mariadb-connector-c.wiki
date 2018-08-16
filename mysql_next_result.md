@@ -16,7 +16,7 @@ Prepares next result set from a previous call to [mysql_real_query()](mysql_real
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init) and connected by [mysql_real_connect()](mysql_real_connect).
 
 ### Notes
-* If a multi query contains errors the return value of [mysql_errno()](mysql_errno)([mysql_error()](mysql_error) might change and there will be no result set available.
+* If a multi query contains errors the return value of [mysql_errno()](mysql_errno) and [mysql_error()](mysql_error) might change and there will be no result set available.
 
 
 ## Return value
