@@ -18,8 +18,9 @@ and others
 - [Building and Installing](./install.md)
 - [Data Structures](./datastructures.md)
 - [Types and Definitions](./types.md)
-- [API Reference](./api.md)
-- [Asynchronous (non blocking) API](async.md)
-- [Prepared Statement API reference](./ps.md)
-- [Replication/Binlog API reference](./rpl.md)
+- [Generic API Reference](genric_api)
+- [Asynchronous (non blocking) API](async_api)
+- [Dynamic columns API reference](dyncol_api)
+- [Prepared Statement API reference](ps_api)
+- [Replication/Binlog API reference](binlog_api)
 
