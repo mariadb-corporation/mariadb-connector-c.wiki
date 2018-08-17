@@ -1,5 +1,5 @@
 ## Name
-mysql_session_track_get_next - 
+mysql_session_track_get_next - Retrieves the next session status change information
 
 ## Synopsis
 ```C
