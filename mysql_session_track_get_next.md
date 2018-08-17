@@ -22,7 +22,7 @@ int mysql_session_track_get_next(MYSQL * mysql,
 ** `SESSION_TRACK_SCHEMA`
 ** `SESSION_TRACK_STATE_CHANGE`
 ** `SESSION_TRACK_GTIDS` (unsupported)
-* `data` - pointer to data, which must be declared as ```Cconst char *```
+* `data` - pointer to data, which must be declared as `const char *`
 * `length` - pointer to a `size_t` variable, which will contain the length of data
 
 ## Return value
