@@ -20,14 +20,14 @@ Performs a statement pointed to by the null terminate string query against the d
 ### Notes
 * For executing multi statements the statements within the null terminated string statements must be separated by a semicolon.
 * If your statement contains binary data you should use [mysql_real_query()](mysql_real_query) or escape your data with [mysql_hex_string()](mysql_hex_string).
-* To determine if a statement returned a result set use the function [mysql_num_fields()](mysql_num_fields).
+* To determine if a statement returned a result set use the function [mysql_field_count()](mysql_field_count).
 
 ## Return value
 Returns zero on success, non zero on failure.
 
 ## See also
 * [mysql_real_query()](mysql_real_query)
-* [mysql_num_fields()](mysql_num_fields)
+* [mysql_field_count()](mysql_field_count)
 * [mysql_hex_string()](mysql_hex_string)
 * [mysql_use_result()](mysql_use_result) 
 * [mysql_store_result()](mysql_store_result)
