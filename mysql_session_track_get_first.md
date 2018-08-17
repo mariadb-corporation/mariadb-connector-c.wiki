@@ -39,4 +39,4 @@ Zero for success, nonzero if no session tracking information is available.
 `mysql_session_track_get_first()` was added in Connector/C 3.0 and MariaDB Server 10.2.
 
 ## See also
-* [mysql_session_track_get_next()]|mysql_session_track_get_next)
+* [mysql_session_track_get_next()](mysql_session_track_get_next)
