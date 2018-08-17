@@ -25,3 +25,4 @@ Returns the length of the encoded (to) string.
 
 ## See also
 * [mysql_escape_string()](mysql_escape_string)
+* [mysql_hex_string()](mysql_hex_string)
