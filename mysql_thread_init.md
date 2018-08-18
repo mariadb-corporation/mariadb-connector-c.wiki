@@ -21,5 +21,5 @@ Returns zero if successful or 1 if an error occurred.
 This function is deprecated since MariaDB Connector/C 3.0.0.
 
 ## See also
-*[mysql_thread_end()](mysql_thread_end)
-*[mysql_thread_safe()](mysql_thread_safe)
+* [mysql_thread_end()](mysql_thread_end)
+* [mysql_thread_safe()](mysql_thread_safe)
