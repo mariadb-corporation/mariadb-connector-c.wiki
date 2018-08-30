@@ -4,7 +4,7 @@ mysql_stmt_bind_param -  Binds parameter to a prepared statement
 ## Synopsis
 ```C
 my_bool mysql_stmt_bind_param(MYSQL_STMT * stmt,
-                              MYSQL_BIND * bnd);
+                              MYSQL_BIND * bind);
 ```
 
 ## Description
