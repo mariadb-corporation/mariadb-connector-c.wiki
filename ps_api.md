@@ -6,3 +6,5 @@
 * [mysql_stmt_attr_get](mysql_stmt_attr_get) - Returns the current value of a statement attribute
 * [mysql_stmt_attr_set](mysql_stmt_attr_set) - Sets attribute of a statement
 * [mysql_stmt_bind_param](mysql_stmt_bind_param) - Binds statemet to a prepared statement
+* [mysql_stmt_bind_result](mysql_stmt_bind_result) - Binds result columns to variables
+* [mysql_stmt_close](mysql_stmt_close) - Closes a prepared statement
