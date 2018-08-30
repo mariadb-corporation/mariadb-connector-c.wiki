@@ -18,7 +18,7 @@ and others
 - [Building and Installing](./install.md)
 - [Data Structures](./datastructures.md)
 - [Types and Definitions](./types.md)
-- [Generic API Reference](genric_api)
+- [Generic API Reference](generic_api)
 - [Asynchronous (non blocking) API](async_api)
 - [Dynamic columns API reference](dyncol_api)
 - [Prepared Statement API reference](ps_api)
