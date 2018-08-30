@@ -22,13 +22,13 @@ The `enum_stmt_attr_type` parameter has the following possible values:
 
 | Value | Type | Description
 |-|-|-
-|`STMT_ATTR_UPDATE_MAX_LENGTH`| `my_bool *` | Indicates if [mysql_stmt_store_result()](mysql_stmt_store_result) will update the max_length value of MYSQL_FIELD structures.
+|`STMT_ATTR_UPDATE_MAX_LENGTH`| `my_bool *` | Indicates if [mysql_stmt_store_result()](mysql_stmt_store_result) will update the max_length value of `MYSQL_FIELD` structures.
 | `STMT_ATTR_CURSOR_TYPE` | `unsigned long * | Possible values are `CURSOR_TYPE_READ_ONLY` or default value `CURSOR_TYPE_NO_CURSOR`.
 | `STMT_ATTR_PREFETCH_ROWS` | `unsigned long *` | Number of rows which will be prefetched. The default value is 1.
 | `STMT_ATTR_PREBIND_PARAMS` | `unsigned int *`| Number of parameters used for [mariadb_stmt_execute_direct()](mariadb_stmt_execute_direct)
 
 ## Notes
-Setting the number of prefetched rows will work only for read only cursors.
+* Setting the number of prefetched rows will work only for read only cursors.
 
 ## See Also
 * [mysql_stmt_attr_set()](mysql_stmt_attr_set)
