@@ -18,7 +18,7 @@ If you want to use a different generator, e.g. for nmake on Windows, you need to
 | Option | Description
 |-|-
 |CMAKE_BUILD_TYPE| Build type: Release, RelWithDebInfo or Debug|
-|CMAKE_INSTALL_PREFIX| Installation base directory|
+|CMAKE_INSTALL_PREFIX| Installation base directory. This option is also used by `mariadb_config`.|
 |CMAKE_C_FLAGS|Flags for C-Compiler|
 
 ### TLS/SSL options
