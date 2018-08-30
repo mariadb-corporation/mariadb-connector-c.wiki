@@ -5,3 +5,4 @@
 * [mysql_stmt_affected_rows](mysql_stmt_affected_rows) - Returns the number of affected rows from previous executed prepared statement. 
 * [mysql_stmt_attr_get](mysql_stmt_attr_get) - Returns the current value of a statement attribute
 * [mysql_stmt_attr_set](mysql_stmt_attr_set) - Sets attribute of a statement
+* [mysql_stmt_bind_param](mysql_stmt_bind_param) - Binds statemet to a prepared statement
