@@ -4,3 +4,4 @@
 * [mariadb_stmt_fetch_fields](mariadb_stmt_fetch_fields) - Returns an array of fields containing the column definitions
 * [mysql_stmt_affected_rows](mysql_stmt_affected_rows) - Returns the number of affected rows from previous executed prepared statement. 
 * [mysql_stmt_attr_get](mysql_stmt_attr_get) - Returns the current value of a statement attribute
+* [mysql_stmt_attr_set](mysql_stmt_attr_set) - Sets attribute of a statement
