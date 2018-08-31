@@ -3,6 +3,8 @@ mysql_stmt_attr_set -  Sets attribute of a statement
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_bool mysql_stmt_attr_set(MYSQL_STMT * stmt,
                             enum enum_stmt_attr_type,
                             const void * attr);
