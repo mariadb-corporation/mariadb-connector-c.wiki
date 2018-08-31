@@ -20,3 +20,8 @@
 * [mysql_stmt_insert_id](mysql_stmt_insert_id) - Get the auto generated id from previously executed prepared 
 statement.
 * [mysql_stmt_next_result](mysql_stmt_next_result) - Returns next prepared statement result set
+* [mysql_stmt_num_rows](mysql_stmt_num_rows) - Returns the number of rows in a prepared statement result set.
+* [mysql_stmt_param_count](mysql_stmt_param_count) - Returns the number of parameter for the given statement. 
+* [mysql_stmt_param_metadata](mysql_stmt_param_metadata) - Not implemented yet
+* [mysql_stmt_prepare](mysql_stmt_prepare) - Prepares a SQL statement for execution. 
+* [mysql_stmt_reset](mysql_stmt_reset) - Resets a prepared statement.
