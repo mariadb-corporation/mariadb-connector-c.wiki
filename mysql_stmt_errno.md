@@ -3,6 +3,8 @@ mysql_stmt_errno - Returns error code for the last statement error
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 unsigned int mysql_stmt_errno(MYSQL_STMT * stmt);
 ```
 
