@@ -3,6 +3,8 @@ mysql_stmt_attr_get - Gets the current value of a statement attribute
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_bool mysql_stmt_attr_get(MYSQL_STMT * stmt,
                             enum enum_stmt_attr_type,
                             void * attr);
