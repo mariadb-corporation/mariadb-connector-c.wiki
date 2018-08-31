@@ -14,4 +14,6 @@
 * [mysql_stmt_execute](mysql_stmt_execute) - Executes a prepared statement
 * [mysql_stmt_fetch](mysql_stmt_fetch) - Fetch result row from a prepared statement
 * [mysql_stmt_fetch_column](mysql_stmt_fetch_column) - Fetches a single column in to a bind buffer
-* [mysql_stmt_field_count](mysql_stmt_field_count) - Returns the number of fields in a result set of a prepared statement. 
+* [mysql_stmt_field_count](mysql_stmt_field_count) - Returns the number of fields in a result set of a prepared statement.
+* [mysql_stmt_free_result](mysql_stmt_free_result) - Frees stored result memory of a prepared statement.
+* [mysql_stmt_init](mysql_stmt_init) - Initializes a prepared statement.
