@@ -8,3 +8,4 @@
 * [mysql_stmt_bind_param](mysql_stmt_bind_param) - Binds statemet to a prepared statement
 * [mysql_stmt_bind_result](mysql_stmt_bind_result) - Binds result columns to variables
 * [mysql_stmt_close](mysql_stmt_close) - Closes a prepared statement
+* [mysql_stmt_data_seek](mysql_stmt_data_seek) - Seeks to an arbitrary row in statement result set
