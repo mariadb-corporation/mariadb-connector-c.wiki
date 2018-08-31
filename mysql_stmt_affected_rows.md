@@ -3,6 +3,8 @@ mysql_stmt_affected_rows - Returns the number of affected rows from previous exe
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_ulonglong mysql_stmt_affected_rows(MYSQL_STMT * stmt);
 ```
 ## Description
