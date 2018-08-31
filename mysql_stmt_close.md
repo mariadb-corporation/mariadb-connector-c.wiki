@@ -3,6 +3,8 @@ mysql_stmt_close - Closes a prepared statement
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_bool mysql_stmt_close(MYSQL_STMT * stmt);
 ```
 
