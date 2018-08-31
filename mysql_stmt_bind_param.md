@@ -3,6 +3,8 @@ mysql_stmt_bind_param -  Binds parameter to a prepared statement
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_bool mysql_stmt_bind_param(MYSQL_STMT * stmt,
                               MYSQL_BIND * bind);
 ```
