@@ -16,7 +16,7 @@ Returns the error code for the most recently invoked statement function that can
 Returns error code. A zero value means that no error occurred.
 
 ## Notes
-* Client error messages are listed in errmsg.h header file, server error messages are listed in mysqld_error.h header file of the server source distribution.
+* Client error messages are listed in `errmsg.h` header file, server error messages are listed in `mysqld_error.h` header file of the server source distribution.
 
 ## See Also
 * [mysql_stmt_error()](mysql_stmt_error),
