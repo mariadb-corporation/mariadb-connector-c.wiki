@@ -3,6 +3,8 @@ mysql_stmt_data_seek - Seeks to an arbitrary row in statement result set
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 void mysql_stmt_data_seek(MYSQL_STMT * stmt,
                           my_ulonglong offset);
 ```
