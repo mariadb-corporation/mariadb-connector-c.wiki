@@ -12,3 +12,4 @@
 * [mysql_stmt_errno](mysql_stmt_errno) - Returns an error number for the last statement error.
 * [mysql_stmt_error](mysql_stmt_error) - Returns a string description for the last statement error.
 * [mysql_stmt_execute](mysql_stmt_execute) - Executes a prepared statement
+* [mysql_stmt_fetch](mysql_stmt_fetch) - Fetch result row from a prepared statement
