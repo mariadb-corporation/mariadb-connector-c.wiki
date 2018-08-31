@@ -2,6 +2,8 @@
 mariadb_stmt_fetch_fields - Returns an array of fields containing the column definitions
 ## Synopsis
 ```C
+#include <mysql.h>
+
 MYSQL_FIELD *mariadb_stmt_fetch_fields(MYSQL_STMT * stmt);
 ```
 
