@@ -19,7 +19,7 @@ Positions the row cursor to an arbitrary row in a result set which was obtained 
 ## Return value
 Returns the previous row offset.
 
-### Notes
+## Notes
 The result set must be obtained by [mysql_use_result()](mysql_use_result).
 
 
