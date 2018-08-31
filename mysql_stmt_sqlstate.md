@@ -16,9 +16,8 @@ Returns a string containing the SQLSTATE error code for the most recently invoke
 ## Return value
 Returns a 5 digit error code. '00000' means no error. The values are specified by ANSI SQL and ODBC.
 
-### Notes
+## Notes
 Please note that not all client library error codes are mapped to SQLSTATE errors. Errors which can't be mapped will returned as value HY000.
-
 
 ## See Also
 * [mysql_stmt_errno()](mysql_stmt_errno)
