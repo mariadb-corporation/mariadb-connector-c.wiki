@@ -11,3 +11,4 @@
 * [mysql_stmt_data_seek](mysql_stmt_data_seek) - Seeks to an arbitrary row in statement result set
 * [mysql_stmt_errno](mysql_stmt_errno) - Returns an error number for the last statement error.
 * [mysql_stmt_error](mysql_stmt_error) - Returns a string description for the last statement error.
+* [mysql_stmt_execute](mysql_stmt_execute) - Executes a prepared statement
