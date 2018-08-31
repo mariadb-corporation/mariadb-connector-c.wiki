@@ -1,5 +1,13 @@
 ## Dynamic Column API
+Dynamic columns allow one to store different sets of columns for each row in a table. It works by storing a set of columns in a blob and having a small set of functions to manipulate it.
 
+Dynamic columns should be used when it is not possible to use regular columns.
+
+A typical use case is when one needs to store items that may have many different attributes (like size, color, weight, etc), and the set of possible attributes is very large and/or unknown in advance. In that case, attributes can be put into dynamic columns.
+
+Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Connector/C it's possible to read, write and manipulate dynamic columns regardless of the server version.
+
+### Dynamic Column API functions
 * [mariadb_dyncol_init()](mariadb_dyncol_init) - Initializes a dynamic column
 * [mariadb_dyncol_free()](mariadb_dyncol_free) - Frees dynamic column memory
 * [mariadb_dyncol_create_many_named()](mariadb_dyncol_create_many_named) - Creates a packed blob with named keys
