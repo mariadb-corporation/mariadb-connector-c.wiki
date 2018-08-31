@@ -25,3 +25,10 @@ statement.
 * [mysql_stmt_param_metadata](mysql_stmt_param_metadata) - Not implemented yet
 * [mysql_stmt_prepare](mysql_stmt_prepare) - Prepares a SQL statement for execution. 
 * [mysql_stmt_reset](mysql_stmt_reset) - Resets a prepared statement.
+* [mysql_stmt_result_metadata](mysql_stmt_result_metadata) - Returns result set metadata from a prepared statement.
+* [mysql_stmt_row_seek](mysql_stmt_row_seek) - Positions row cursor.
+* [mysql_stmt_row_tell](mysql_stmt_row_tell) - Returns position of the result cursor.
+* [mysql_stmt_send_long_data](mysql_stmt_send_long_data) - Send data in chunks.
+* [mysql_stmt_sqlstate](mysql_stmt_sqlstate) - Returns SQLSTATE error from previous statement operation.
+* [mysql_stmt_store_result](mysql_stmt_store_result) - Transfers a result set from a prepared statement.
+* [mysql_stmt_warning_count](mysql_stmt_warning_count) - Returns the number of warnings from the last executed statement.
