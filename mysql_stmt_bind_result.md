@@ -3,6 +3,8 @@ mysql_stmt_bind_result - binds result columns to variables
 
 ## Synopsis
 ```C
+#include <mysql.h>
+
 my_bool mysql_stmt_bind_result(MYSQL_STMT * stmt,
                                MYSQL_BIND * bind);
 
