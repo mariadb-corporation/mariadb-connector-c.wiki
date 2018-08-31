@@ -9,3 +9,5 @@
 * [mysql_stmt_bind_result](mysql_stmt_bind_result) - Binds result columns to variables
 * [mysql_stmt_close](mysql_stmt_close) - Closes a prepared statement
 * [mysql_stmt_data_seek](mysql_stmt_data_seek) - Seeks to an arbitrary row in statement result set
+* [mysql_stmt_errno](mysql_stmt_errno) - Returns an error number for the last statement error.
+* [mysql_stmt_error](mysql_stmt_error) - Returns a string description for the last statement error.
