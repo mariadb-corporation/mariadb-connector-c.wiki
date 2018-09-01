@@ -22,4 +22,4 @@ Returns `ER_DYNCOL_OK` on success, otherwise error.
 * `mariadb_dyncol_column_count()` doesn't count NULL values.
 
 ## See also
-* [Dynamic Column Error Codes](mariadb_dyncol_errors)
+* [Dynamic Column Error Codes](dyncol_typesanddefs#Error codes)
