@@ -7,6 +7,10 @@ A typical use case is when one needs to store items that may have many different
 
 Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Connector/C it's possible to read, write and manipulate dynamic columns regardless of the server version.
 
+### Structures, Types and Definitions
+* [Dynamic Column structures](dyncol_structures)
+* [Dynamic Column types and definitions](dyncol_typesanddefs)
+
 ### Dynamic Column API functions
 * [mariadb_dyncol_column_count](mariadb_dyncol_column_count) - Returns the number of columns
 * [mariadb_dyncol_init()](mariadb_dyncol_init) - Initializes a dynamic column
