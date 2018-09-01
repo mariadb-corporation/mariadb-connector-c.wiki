@@ -22,7 +22,7 @@ Returns zero on success, non-zero on failure.
 ## Notes
 * Since the number of parameter of the statement is unknown before execution it is mandatory to set the number of parameters via the [mysql_stmt_attr_set()](mysql_stmt_attr_set) function.
 
-* If the SQL statement is a zero-terminated string, you can also pass -1 as length.
+* If the SQL statement is a zero-terminated string, you can also pass `-1` as length.
 * The statement handle is intended for one-time execution. Reusing the statement handle might lead to unexpected behavior.
 
 ## History
