@@ -5,7 +5,9 @@ mariadb_stmt_execute_direct - prepares and executes a prepared statement
 ```
 #include <mysql.h>
 
-int mariadb_stmt_execute_direct(MYSQL_STMT * stmt, const char *query, size_t length);
+int mariadb_stmt_execute_direct(MYSQL_STMT * stmt,
+                                const char *query,
+                                size_t length);
 ```
 
 ## Description
