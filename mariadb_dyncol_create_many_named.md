@@ -26,6 +26,10 @@ Create a dynamic column from arrays of values and names.
 ## Return value
 Returns `ER_DYNCOL_OK` on success, otherwise error.
 
+## Notes
+* To delete, update or insert new columns into an existing dynamic column use [mariadb_dyncol_update_many_named](mariadb_dyncol_update_many_named) function
+
 ## See also
 * [mariadb_dyncol_create_many_num](mariadb_dyncol_create_many_num)
+* [mariadb_dyncol_update_many_named](mariadb_dyncol_update_many_named)
 * [Dynamic Column Error Codes](dyncol_typesanddefs#error-codes)
