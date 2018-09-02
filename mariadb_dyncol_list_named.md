@@ -14,6 +14,9 @@ mariadb_dyncol_list_named(DYNAMIC_COLUMN *str,
 ## Description
 Lists the column keys inside a dynamic column.
 
+## Notes
+* The application program needs to free the allocated memory for `column_count` and `column_keys` parameter.
+
 ## Parameter
 * `*str` - Dynamic column
 * `*column_count` - A pointer to an unsigned integer which stores the number of columns
