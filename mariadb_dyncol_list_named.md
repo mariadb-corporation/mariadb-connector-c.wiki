@@ -5,6 +5,7 @@ mariadb_dyncol_list_named - Lists column keys in dynamic column
 ```C
 #include <mariadb_dyncol.h>
 
+enum enum_dyncol_func_result
 mariadb_dyncol_list_named(DYNAMIC_COLUMN *str,
                           uint *column_count,
                           MYSQL_LEX_STRING **column_keys);
