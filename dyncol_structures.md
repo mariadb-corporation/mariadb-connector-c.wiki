@@ -40,3 +40,16 @@ struct st_dynamic_column_value
 };
 typedef struct st_dynamic_column_value DYNAMIC_COLUMN_VALUE;
 ```
+
+### MYSQL_LEX_STRING
+
+`MYSQL_LEX_STRING` is a structure which represents a binary string.
+
+```C
+struct st_mysql_lex_string
+{
+  char *str;
+  size_t length;
+};
+typedef struct st_mysql_lex_string MYSQL_LEX_STRING;
+```
