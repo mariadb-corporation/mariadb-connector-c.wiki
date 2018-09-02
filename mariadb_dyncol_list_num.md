@@ -22,6 +22,9 @@ Lists the column numbers inside a dynamic column.
 ## Return value
 Returns `ER_DYNCOL_OK` on success, otherwise error.
 
+## Notes
+* The application program needs to free the allocated memory for `column_count` and `column_numbers` parameter.
+
 ## See also
 * [mariadb_dyncol_list_named](mariadb_dyncol_list_named)
 * [mariadb_dyncol_list_json](mariadb_dyncol_list_json)
