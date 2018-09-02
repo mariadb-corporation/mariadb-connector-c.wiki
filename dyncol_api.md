@@ -12,14 +12,22 @@ Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Con
 * [Dynamic Column types and definitions](dyncol_typesanddefs)
 
 ### Dynamic Column API functions
+* [mariadb_dyncol_check](mariadb_dyncol_check) - Check if a dynamic column has correct format
+* [mariadb_dyncol_column_cmp_named](mariadb_dyncol_column_cmp_named) - Compare two column names
 * [mariadb_dyncol_column_count](mariadb_dyncol_column_count) - Gets the number of columns in a dynamic column
-* [mariadb_dyncol_init](mariadb_dyncol_init) - Initializes a dynamic column
-* [mariadb_dyncol_free](mariadb_dyncol_free) - Frees dynamic column memory
 * [mariadb_dyncol_create_many_named](mariadb_dyncol_create_many_named) - Creates a dynamic column with named keys
 * [mariadb_dyncol_create_many_num](mariadb_dyncol_create_many_num) - Creates a dynamic column with numeric keys
-* [mariadb_dyncol_update_many_named](mariadb_dyncol_update_many_named) - Updates a dynamic column with named keys
-* [mariadb_dyncol_update_many_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
 * [mariadb_dyncol_exists_named](mariadb_dyncol_exists_named) - Checks if a column with named key exists
 * [mariadb_dyncol_exists_num](mariadb_dyncol_exists_num) - Checks if column with numeric key exists
+* [mariadb_dyncol_free](mariadb_dyncol_free) - Frees dynamic column memory
+* [mariadb_dyncol_get_named](mariadb_dyncol_get_named) - Get value of a column with given key
+* [mariadb_dyncol_get_num](mariadb_dyncol_get_num) - Get value of a column with given number
+* [mariadb_dyncol_has_names](mariadb_dyncol_has_names) - Checks if dynamic column uses named keys
+* [mariadb_dyncol_init](mariadb_dyncol_init) - Initializes a dynamic column
+* [mariadb_dyncol_list_json](mariadb_dyncol_list_json) - Get content of a dynamic column in JSON format
 * [mariadb_dyncol_list_named](mariadb_dyncol_list_named) - Lists columns in a dynamic column
 * [mariadb_dyncol_list_num](mariadb_dyncol_list_num) - Lists columns in a dynamic column
+* [mariadb_dyncol_unpack](mariadb_dyncol_unpack) - Get values of all columns
+* [mariadb_dyncol_update_many_named](mariadb_dyncol_update_many_named) - Updates a dynamic column with named keys
+* [mariadb_dyncol_update_many_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
+* [mariadb_dyncol_value_init](mariadb_dyncol_value_init) - Initializes a dynamic column value
