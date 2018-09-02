@@ -17,8 +17,8 @@ Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Con
 * [mariadb_dyncol_free](mariadb_dyncol_free) - Frees dynamic column memory
 * [mariadb_dyncol_create_many_named](mariadb_dyncol_create_many_named) - Creates a dynamic column with named keys
 * [mariadb_dyncol_create_many_num](mariadb_dyncol_create_many_num) - Creates a dynamic column with numeric keys
-* [mariadb_dyncol_create_update_named](mariadb_dyncol_update_many_named) - Updates a dynamic column with named keys
-* [mariadb_dyncol_create_update_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
+* [mariadb_dyncol_update_named](mariadb_dyncol_update_many_named) - Updates a dynamic column with named keys
+* [mariadb_dyncol_update_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
 * [mariadb_dyncol_exists_named](mariadb_dyncol_exists_named) - Checks if a column with named key exists
 * [mariadb_dyncol_exists_num](mariadb_dyncol_exists_num) - Checks if column with numeric key exists
 * [mariadb_dyncol_list_named](mariadb_dyncol_list_named) - Lists columns in a dynamic column
