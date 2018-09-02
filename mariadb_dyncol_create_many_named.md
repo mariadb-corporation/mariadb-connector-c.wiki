@@ -14,7 +14,7 @@ mariadb_dyncol_create_many_named(DYNAMIC_COLUMN *str,
 ```
 
 ## Description
-Create a dynamic cokumn from arrays of values and names.
+Create a dynamic column from arrays of values and names.
 
 ## Parameter
 * `*str` - A pointer to a dynamic column structure
