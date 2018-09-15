@@ -11,7 +11,7 @@ void mysql_close(MYSQL *mysql);
 Closes a previously opened connection and deallocates all memory. 
 
 ## Notes
-* To reuse a connection handle after `mysql_close()` the handle must be initialized by [mysql_init()](mysql_init).
+* To reuse a connection handle after `mysql_close()` the handle must be initialized again by [mysql_init()](mysql_init).
 
 ## See also
 * [mysql_init()](mysql_init)
