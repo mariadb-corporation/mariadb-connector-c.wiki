@@ -16,11 +16,6 @@ MYSQL * mysql_real_connect(MYSQL *mysql,
 ## Description
 Establishes a connection to a database server.
 
-**Note:**
-* The password doesn't need to be encrypted before executing mysql_real_connect(). This will be handled in the client server protocol.
-* The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
-* mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
-
 ### Parameter
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init)
 * `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol.
@@ -43,6 +38,11 @@ Establishes a connection to a database server.
 
 ## Return value
 returns a connection handle (same as passed for 1st parameter) or NULL on error. On error, please check [mysql_errno()](mysql_errno) and [mysql_error()](mysql_error) functions for more information.
+
+## Notes
+* The password doesn't need to be encrypted before executing mysql_real_connect(). This will be handled in the client server protocol.
+* The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
+* mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
 
 ## See also
 * [mysql_init()](mysql_init)
