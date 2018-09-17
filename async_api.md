@@ -13,4 +13,5 @@ For a complete overview please refer to the list of [blocking api functions](non
 
 * [Activating non blocking mode](activate_non_blocking)
 * [Example](example_non_blocking)
+* [List of blocking api functions](non_blocking_functions)
 * [Restrictions](restrictions_non_blocking)
