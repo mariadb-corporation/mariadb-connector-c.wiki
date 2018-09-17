@@ -9,9 +9,9 @@ For example for the api function `int mysql_real_query(MYSQL, query, query_lengt
 * `int mysql_real_query_start(&status, MYSQL, query, query_length)`
 * `int mysql_real_query_cont(&status, MYSQL, wait_status)`
 
-For a complete overview please refer to the list of [blocking api functions](non_blocking_functions).
+For a complete overview please refer to the list of [blocking api functions](blocking_functions).
 
 * [Activating non blocking mode](activate_non_blocking)
 * [Example](example_non_blocking)
-* [List of blocking api functions](non_blocking_functions)
+* [List of blocking api functions](blocking_functions)
 * [Restrictions](restrictions_non_blocking)
