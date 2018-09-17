@@ -8,7 +8,7 @@ mariadb_dyncol_init - Initializes a dynamic column
 void mariadb_dyncol_init(DYNAMIC_COLUMN *str)
 ```
 ## Description
-Initioalizes a dynamic column.
+The `mariadb_dyncol_init()` macro initializes a dynamic column.
 
 ## Parameter
 * `*str` - A pointer to a `DYNAMIC_COLUMN` structure
@@ -18,3 +18,4 @@ Initioalizes a dynamic column.
 
 ## See also
 * [mariadb_dyncol_free()](mariadb_dyncol_free)
+* [mariadb_dyncol_value_init()](mariadb_dyncol_value_init)
