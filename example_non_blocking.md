@@ -1,4 +1,4 @@
-== Example
+## Example
 
 To do non-blocking operation, an application first calls `mysql_real_query_start()` instead of `mysql_real_query()`, passing the same parameters.
 
