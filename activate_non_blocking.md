@@ -1,9 +1,9 @@
 ## Activating non blocking mode
 
-Before using any non-blocking operation, it is necessary to enable it first by setting the MYSQL_OPT_NONBLOCK option:
+Before using any non-blocking operation, it is necessary to enable it first by setting the `MYSQL_OPT_NONBLOCK` option via [mysql_optionsv()](mysql_optionsv) api function:
 
 ```C
-mysql_options(&mysql, MYSQL_OPT_NONBLOCK, 0);
+mysql_optionsv(mysql, MYSQL_OPT_NONBLOCK, 0);
 ```
 
 This call can be made at any time — typically it will be done at the start, before `mysql_real_connect()`, but it can be done at any time to start using non-blocking operations.
