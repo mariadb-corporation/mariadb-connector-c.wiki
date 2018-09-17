@@ -31,3 +31,7 @@ Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Con
 * [mariadb_dyncol_update_many_named](mariadb_dyncol_update_many_named) - Updates a dynamic column with named keys
 * [mariadb_dyncol_update_many_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
 * [mariadb_dyncol_value_init](mariadb_dyncol_value_init) - Initializes a dynamic column value
+
+### Examples
+* [Create a dynamic column](example_create_dyncol)
+* [Store a dynamic column in a blob](example_store_dyncol)
