@@ -12,3 +12,4 @@ For example for the api function `int mysql_real_query(MYSQL, query, query_lengt
 For a complete overview please refer to the list of [blocking api functions](non_blocking_functions).
 
 * [Activating non blocking mode](activate_non_blocking)
+* [Restrictions](restrictions_non_blocking)
