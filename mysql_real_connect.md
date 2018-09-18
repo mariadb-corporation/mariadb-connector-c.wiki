@@ -46,7 +46,7 @@ returns a connection handle (same as passed for 1st parameter) or NULL on error.
 
 ## See also
 * [mysql_init()](mysql_init)
-* [mysql_close](mysql_close)
+* [mysql_close()](mysql_close)
 * [mariadb_reconnect()](mariadb_reconnect)
 * [mysql_error()](mysql_error)
 * [mysql_errno()](mysql_errno)
