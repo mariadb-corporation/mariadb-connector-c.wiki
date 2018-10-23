@@ -28,7 +28,7 @@ The `enum_stmt_attr_type` parameter has the following possible values:
 | `STMT_ATTR_CURSOR_TYPE` | `unsigned long *` | Possible values are `CURSOR_TYPE_READ_ONLY` or default value `CURSOR_TYPE_NO_CURSOR`.
 | `STMT_ATTR_PREFETCH_ROWS` | `unsigned long *` | Number of rows which will be prefetched. The default value is 1.
 | `STMT_ATTR_PREBIND_PARAMS` | `unsigned int *`| Number of parameters used for [mariadb_stmt_execute_direct()](mariadb_stmt_execute_direct)
-| `STMT_ATTR_STATE` | `enum mysql_stmt_state` | Status of prepared statement. Possible values are defined in `enum mysql_stmt_state`. This option was added in MariaDB Connector/C 3.1.0
+| `STMT_ATTR_STATE` | `enum mysql_stmt_state *` | Status of prepared statement. Possible values are defined in `enum mysql_stmt_state`. This option was added in MariaDB Connector/C 3.1.0
 
 ## Notes
 * Setting the number of prefetched rows will work only for read only cursors.
