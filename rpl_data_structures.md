@@ -2,7 +2,7 @@
 
 Structures and type definitions for Binglog/Replication API are defined in source file `include/mariadb_rpl.h`.
 
-## MARIADB_STRING
+### MARIADB_STRING
 `MARIADB_STRING` is a simple structure (same as `MYSQL_STRING` and `MYSQL_LEX_STRING`) which stores a string together with its length.
 ```C
 typedef struct {
@@ -11,7 +11,7 @@ typedef struct {
 } MARIADB_STRING;
 ```
 
-## MARIADB_GTID
+### MARIADB_GTID
 `MARIADB_GTID` is used to store the global transaction id. The global transaction id is defined by three numbers:
 The domain id, the server id and the sequence number.
 
@@ -23,8 +23,8 @@ typedef struct st_mariadb_gtid {
 } MARIADB_GTID;
 ```
 
-## MARIADB_RPL
-`MARIADB_RPL` is the generic replication handle, which represents a replication connection and is used by all binlg/replication API calls. The `MARIADB_RPL` structure is considered to be opaque, instead of accessing its internal members you should use the api functions `mariadb_rpl_optionsv` and `mariadb_rpl_get_optionsv`.
+### MARIADB_RPL
+`MARIADB_RPL` is the generic replication handle, which represents a replication connection and is used by all binlog/replication API calls. The `MARIADB_RPL` structure is considered to be opaque, instead of accessing its internal members you should use the api functions `mariadb_rpl_optionsv` and `mariadb_rpl_get_optionsv`.
 
 ```C
 typedef struct st_mariadb_rpl {
@@ -39,4 +39,86 @@ typedef struct st_mariadb_rpl {
   uint32_t flags;
   uint8_t fd_header_len; /* header len from last format description event */
 } MARIADB_RPL;
+```
+
+## Events
+
+### MARIADB_RPL_EVENT
+
+```MARIADB_RPL_EVENT``` structure is returned by `mariadb_rpl_fetch()` API function. Beside a common header it contains different event types which are combined in `event` union.
+
+```C
+typedef struct st_mariadb_rpl_event
+{
+  /* common header */
+  MA_MEM_ROOT memroot;
+  unsigned int checksum;
+  char ok;
+  enum mariadb_rpl_event event_type;
+  unsigned int timestamp;
+  unsigned int server_id;
+  unsigned int event_length;
+  unsigned int next_event_pos;
+  unsigned short flags;
+  /****************/
+  union {
+    struct st_mariadb_rpl_rotate_event rotate;
+    struct st_mariadb_rpl_query_event query;
+    struct st_mariadb_rpl_format_description_event format_description;
+    struct st_mariadb_rpl_gtid_list_event gtid_list;
+    struct st_mariadb_rpl_checkpoint_event checkpoint;
+    struct st_mariadb_rpl_xid_event xid;
+    struct st_mariadb_rpl_gtid_event gtid;
+    struct st_mariadb_rpl_annotate_rows_event annotate_rows;
+    struct st_mariadb_rpl_table_map_event table_map;
+    struct st_mariadb_rpl_rand_event rand;
+    struct st_mariadb_rpl_encryption_event encryption;
+    struct st_mariadb_rpl_intvar_event intvar;
+    struct st_mariadb_rpl_uservar_event uservar;
+    struct st_mariadb_rpl_rows_event rows;
+    struct st_mariadb_rpl_heartbeat_event heartbeat;
+  } event;
+} MARIADB_RPL_EVENT;
+```
+Depending on the event type information sent by master will be stored in the corresponding member of the event union:
+
+#### ANNOTATE_ROWS_EVENT
+event_type value= 160 (0xA0)
+
+```C
+struct st_mariadb_rpl_annotate_rows_event {
+  MARIADB_STRING statement;
+};
+```
+
+#### BINLOG_CHECKPOINT_EVENT
+event_type value= 161 (0xA1)
+
+```C
+struct st_mariadb_rpl_checkpoint_event {
+  MARIADB_STRING filename;
+};
+```
+
+#### START_ENCRYPTION_EVENT
+event_type value= 164 (0xA4)
+```C
+struct st_mariadb_rpl_encryption_event {
+  char scheme;
+  unsigned int key_version;
+  char *nonce;
+};
+```
+
+#### FORMAT_DESCRIPTION_EVENT
+event_type value= 15 (0x0F)
+
+```C
+struct st_mariadb_rpl_format_description_event
+{
+  uint16_t format;
+  char *server_version;
+  uint32_t timestamp;
+  uint8_t header_len;
+};
 ```
