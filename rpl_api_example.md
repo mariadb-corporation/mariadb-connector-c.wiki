@@ -1,6 +1,10 @@
 ## Binlog/Replication API exampe
 
 ```C
+
+#include <mysql.h>
+#include <mariadb_rpl.h>
+
 static int read_events(MYSQL *mysql)
 {
   MARIADB_RPL_EVENT *event= NULL;
