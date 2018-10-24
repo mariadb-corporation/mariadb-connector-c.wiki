@@ -199,3 +199,57 @@ struct st_mariadb_rpl_rotate_event {
   MARIADB_STRING filename;
 };
 ```
+
+#### WRITE_ROWS_EVENT_V1, UPDATE_ROWS_EVENT_V1, DELETE_ROWS_EVENT_V1
+event_type values= 23, 24, 25  (0x17, 0x18, 0x19)
+
+```C
+struct st_mariadb_rpl_rows_event {
+  enum mariadb_row_event_type type;
+  uint64_t table_id;
+  uint16_t flags;
+  uint32_t column_count;
+  char *column_bitmap;
+  char *column_update_bitmap;
+  size_t row_data_size;
+  void *row_data;
+};
+```
+
+#### TABLE_MAP_EVENT
+event_type value=19 (0x13)
+
+```C
+struct st_mariadb_rpl_table_map_event {
+  unsigned long long table_id;
+  MARIADB_STRING database;
+  MARIADB_STRING table;
+  unsigned int column_count;
+  char *column_types;
+  MARIADB_STRING metadata;
+  char *null_indicator;
+};
+```
+
+#### USERVAR_EVENT
+event_type value=14 (0x0E)
+
+```C
+struct st_mariadb_rpl_uservar_event {
+  MARIADB_STRING name;
+  uint8_t is_null;
+  uint8_t type;
+  uint32_t charset_nr;
+  MARIADB_STRING value;
+  uint8_t flags;
+};
+```
+
+#### XID_EVENT
+event_type value=16 (0x10)
+
+```C
+struct st_mariadb_rpl_xid_event {
+  uint64_t transaction_nr;
+};
+```
