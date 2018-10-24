@@ -11,7 +11,6 @@ static int read_events(MYSQL *mysql)
   MARIADB_RPL *rpl= mariadb_rpl_init(mysql);
 
   mysql_query(mysql, "SET @mariadb_slave_capability=4");
-  mysql_query(mysql, "SET NAMES latin1");
   mysql_query(mysql, "SET @slave_gtid_strict_mode=1");
   mysql_query(mysql, "SET @slave_gtid_ignore_duplicates=1");
   mysql_query(mysql, "SET NAMES utf8");
