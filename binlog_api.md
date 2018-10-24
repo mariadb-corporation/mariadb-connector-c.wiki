@@ -3,4 +3,4 @@ The main mechanism used in replication is the binary log. If binary logging is e
 * [Replication API Data structures](rpl_data_structures)
 * [Replication API Types and definitions](rpl_types_definitions)
 * [Replication API Function reference](rpl_api_reference)
-* [Example](rpl_api_exampe)
+* [Example](rpl_api_example)
