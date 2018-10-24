@@ -1,4 +1,4 @@
-## Binlog/Replication API exampe
+## Binlog/Replication API example
 
 ```C
 
