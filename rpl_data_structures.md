@@ -122,3 +122,80 @@ struct st_mariadb_rpl_format_description_event
   uint8_t header_len;
 };
 ```
+
+#### GTID_EVENT
+event_type value= 162 (0xA2)
+
+```C
+struct st_mariadb_rpl_gtid_event {
+  uint64_t sequence_nr;
+  uint32_t domain_id;
+  uint8_t flags;
+  uint64_t commit_id;
+};
+```
+
+####  GTID_LIST_EVENT
+event_type value= 163 (0xA3)
+
+```C
+struct st_mariadb_rpl_gtid_list_event {
+  uint32_t gtid_cnt;
+  MARIADB_GTID *gtid;
+};
+```
+
+#### HEARTBEAT_LOG_EVENT
+event_type value= 27 (0x1B)
+
+```C
+struct st_mariadb_rpl_heartbeat_event {
+  uint32_t timestamp;
+  uint32_t next_position;
+  uint8_t type;
+  uint16_t flags;
+};
+```
+#### INTVAR_EVENT
+event_type value=5 (0x05)
+
+```C
+struct st_mariadb_rpl_intvar_event {
+  char type;
+  unsigned long long value;
+};
+```
+
+#### QUERY_EVENT
+event_type value=2 (0x02)
+
+```C
+struct st_mariadb_rpl_query_event {
+  uint32_t thread_id;
+  uint32_t seconds;
+  MARIADB_STRING database;
+  uint32_t errornr;
+  MARIADB_STRING status;
+  MARIADB_STRING statement;
+};
+```
+
+#### RAND_EVENT
+event_type value=13 (0x0D)
+
+```C
+struct st_mariadb_rpl_rand_event {
+  unsigned long long first_seed;
+  unsigned long long second_seed;
+};
+```
+
+#### ROTATE_EVENT
+event_type value=4 (0x04)
+
+```C
+struct st_mariadb_rpl_rotate_event {
+  unsigned long long position;
+  MARIADB_STRING filename;
+};
+```
