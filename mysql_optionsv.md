@@ -92,7 +92,7 @@ Specify the name of a file which contains one or more trusted CAs.
 * `MYSQL_OPT_SSL_CAPATH`\
 Specify the path which contains trusted CAs.
 * `MYSQL_OPT_SSL_CIPHER`\
-Specify one or more cipher suites for TLS encryption. Even if Connector/C supports TLSv1.3 protocol, it is not possible yet to specify TLSv1.3 cipher suites.
+Specify one or more (SSLv3, TLSv1.0 or TLSv1.2) cipher suites for TLS encryption. Even if Connector/C supports TLSv1.3 protocol, it is not possible yet to specify TLSv1.3 cipher suites.
 * `MYSQL_OPT_SSL_CRL`\
 Specify a file with a certificate revocation list.
 * `MYSQL_OPT_SSL_CRLPATH`\
