@@ -15,7 +15,7 @@ my_bool mysql_ssl_set(MYSQL *mysql,
 
 
 ## Description
-Used for establishing a [secure-connections()](secure TLS connection]]. It must be called before attempting to use [mysql_real_connect()](mysql_real_connect). TLS support must be enabled in the client library in order for the function to have any effect.
+Used for establishing a secure TLS connection. It must be called before attempting to use [mysql_real_connect()](mysql_real_connect). TLS support must be enabled in the client library in order for the function to have any effect.
 
 NULL can be used for an unused parameter. Always returns zero.
 
@@ -25,10 +25,11 @@ NULL can be used for an unused parameter. Always returns zero.
 * `cert` - path to the certificate file.
 * `ca` - path to the certificate authority file.
 * `capath` - path to the directory containing the trusted TLS CA certificates in PEM format.
-* `cipher` list of permitted ciphers to use for TLS encryption.
+* `cipher` list of permitted cipher suites to use for TLS encryption.
 
 ### Notes
 * [mysql_real_connect()](mysql_real_connect) will return an error if attempting to connect and TLS is incorrectly set up.
+* Even if Connector/C supports TLSv1.3 protocol, it is not possible yet to specify TLSv1.3 cipher suites via `cipher` parameter.
 
 
 ## See also
