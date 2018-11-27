@@ -25,7 +25,7 @@ NULL can be used for an unused parameter. Always returns zero.
 * `cert` - path to the certificate file.
 * `ca` - path to the certificate authority file.
 * `capath` - path to the directory containing the trusted TLS CA certificates in PEM format.
-* `cipher` list of permitted cipher suites to use for TLS encryption.
+* `cipher` list of permitted (SSLv3, TLSv1.0 or TLSv1.2) cipher suites to use for TLS encryption.
 
 ### Notes
 * [mysql_real_connect()](mysql_real_connect) will return an error if attempting to connect and TLS is incorrectly set up.
