@@ -1,6 +1,7 @@
 ## Generic API Reference
 
 * [mariadb_cancel](mariadb_cancel) - Immediately aborts a connection
+* [mariadb_connection](mariadb_connection) - Check if the client is connected to a MariaDB database server
 * [mariadb_get_infov](mariadb_get_infov) - retrieves generic or connection releated information
 * [mariadb_reconnect](mariadb_reconnect) - reconnects to a server
 * [mysql_affected_rows](mysql_affected_rows) - returns the number of rows affected by the last operation
