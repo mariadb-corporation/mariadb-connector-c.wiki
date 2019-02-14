@@ -5,7 +5,7 @@ mariadb_connection - checks if the client is connected to a MariaDB database ser
 ```C
 #include <mysql.h>
 
-int mariadb_connection(MYSQL * mysql);
+my_bool mariadb_connection(MYSQL * mysql);
 ```
 
 ## Description
