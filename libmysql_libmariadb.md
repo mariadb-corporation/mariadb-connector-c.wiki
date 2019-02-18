@@ -39,3 +39,68 @@ No rule without exception: For example, the mysql_optionsv function only exists 
 * `mariadb_dyncol-*` (dynamic column api)
 * `mysql_async_*`  (asynchronous/non-blocking API)
 * `mariadb_rpl_*` (replication/binlog API)
+
+## Protocol
+
+Especially in the last versions (MySQL C/C> = 5.7 and MariaDB C/C> = 3.0) some protocol extensions were added which are not or only partially supported:
+
+|Protocol|MySQL C/C|MariaDB C/C|
+|---|---|---|
+|X-Protocol|X|-|
+|Extended OK packet|X|- (scheduled for 3.1)|
+|Prepared statement bulk insert|-|X|
+|Prepared statemnt direct execution|-|X|
+
+## Client authentication plugins
+Both MySQL and MariaDB Connector/C support different kind of pluggable client authentication plugins:
+
+| Authentication plugin | MySQL C/C | MariaDB C/C|
+|--|--|--|
+|Native password | X | X |
+|Old password | X (removed in latest verison) | X |
+|Cleartext | X | X |
+|Dialog| X | X |
+|SHA256| X | X¹ |
+|Caching SHA2| X | X¹ |
+|Kerberos/GSSAPI| - | X |
+|ed25519| - | X |
+
+¹= requires OpenSSL, LibreSSL or GnuTLS
+
+## Security/TLS (Transport layer security protocol)
+Both MySQL and MariaDB Connector/C support secure connection using the TLS protocol, however with some differences:
+
+### Supported TLS libraries
+
+|TLS library|MySQL C/C|MariaDB C/C|
+|--|--|--|
+| OpenSSL | X | X |
+| LibreSSL | X | X |
+| GnuTLS | - | X |
+| Windows Schannel | - | X |
+| WolfSSL | X | -²|
+| Yassl | X | -²|
+
+²= license incompatible
+
+### Supported TLS protocols
+|Protocol version|MySQL C/C|MariaDB C/C|
+|--|--|--|
+|SSLv3| x (yassl only) | - |
+|TLSv1.0| X | X
+|TLSv1.1| X | X
+|TLSv1.2| X (not yassl)| X
+|TLSv1.3| X (not yassl)| X
+
+### Supported TLS features 
+| Feature|MySQL C/C| MariaDB C/C|
+|--|--|--|
+| ssl mode | X | - |
+| server certificate verification | X | X |
+| passphrase protected keys | - | X |
+| force use of tls version | - | X |
+| certificate finger print verification| - | X |
+
+
+
+
