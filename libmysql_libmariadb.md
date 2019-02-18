@@ -20,3 +20,22 @@ API functions which are supported by both MySQL and MariaDB Connector/C are pref
 
 No rule without exception: For example, the mysql_optionsv function only exists in MariaDB Connector / C. It was added as an extension of the existing mysql_options function to allow a function call with a variable number of parameters.
 
+### Unsupported API functions
+
+#### Unsupported functions in MariaDB Connector/C
+* `mysql_reset_server_public_key`
+* `mysql_result_metadata`  (scheduled for MariaDB C/C 3.1)
+* `mysql_binlog_*` (The binlog replication API in MariaDB C/C 3.1 has a different interface)
+
+#### Unsupported functions in MySQL Connector/C
+* `mariadb_connection` 
+* `mysql_optionsv`
+* `mysql_get_info`
+* `mariadb_reconnect`
+* `mariadb_cancel`
+* `mariadb_stmt_execute_direct`
+* `mysql_stmt_warning_count`
+* `mysql_get_timeout_value/ms`
+* `mariadb_dyncol-*` (dynamic column api)
+* `mysql_async_*`  (asynchronous/non-blocking API)
+* `mariadb_rpl_*` (replication/binlog API)
