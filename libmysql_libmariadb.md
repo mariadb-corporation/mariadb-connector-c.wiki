@@ -52,12 +52,12 @@ Especially in the last versions (MySQL C/C> = 5.7 and MariaDB C/C> = 3.0) some p
 |Prepared statemnt direct execution|-|X|
 
 ## Client authentication plugins
-Both MySQL and MariaDB Connector/C support different kind of pluggable client authentication plugins:
+Both MySQL and MariaDB Connector/C support different kind of plugable client authentication plugins:
 
 | Authentication plugin | MySQL C/C | MariaDB C/C|
 |--|--|--|
 |Native password | X | X |
-|Old password | X (removed in latest verison) | X |
+|Old password | X (removed in newer versions) | X |
 |Cleartext | X | X |
 |Dialog| X | X |
 |SHA256| X | X¹ |
