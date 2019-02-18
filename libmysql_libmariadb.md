@@ -101,6 +101,61 @@ Both MySQL and MariaDB Connector/C support secure connection using the TLS proto
 | force use of tls version | - | X |
 | certificate finger print verification| - | X |
 
+## Coding hints
 
+### General advice
+* Consider structures to be opaque
+** don't access internal members, e.g. like `mysql->reconnect`
+** instead use mysql_optionsv/mysql_get_optionsv for setting or retrieving information
+* If there is no api function or option available for retrieving internal information, file a task in Jira system
+* Don't include other files than `mysql.h` (unless you need some special API like dynamic columns or you're writing a client plugin using the client plugin interface)
 
+### Detecting server and client library type
+
+Often, an application will be able to build with both MariaDB or MySQL Connector/C and to connect either to a MySQL or a MariaDB server. In this case often it is necessary to determine the type of the server and/or the client library in use.
+
+#### MariaDB or MySQL server?
+Using MariaDB Connector/C it's quite simple to detect if the application is connected to MariaDB or MySQL server by using the API function `mariadb_connection()`:
+
+```C
+  if (mysql && mariadb_connection(mysql))
+    printf("We're connected to a MariaDB database server");
+```
+
+When using MySQL Connector/C or you application supports both Connectors, the server version needs to be retrieved by `mysql_get_server_info()` and the returned string must be checked if it contains the string "mariadb":
+
+```C
+char *server_version= mysql_get_server_info(mysql);
+if (strstr(mysql->server_version, "MariaDB") ||
+    strstr(mysql->server_version, "-maria-"))
+  printf("Connected to a MariaDB server\n");
+```
+#### MySQL or MariaDB Connector/C
+Due to some differences an application often needs to check which connector is in use.
+
+##### Detecting Connector at compile time
+The simplest solution to detect the type of connector at compile time is to check if the preprocessor definition `MARIADB_BASE_VERSION` is defined:
+
+```C
+#ifdef MARIADB_BASE_VERSION
+  const char *client_library= "MariaDB Connector/C";
+#else
+  const char *client_library= "MySQL Connector/C";
+#endif
+```
+##### Detecting Connector at run time
+Since neither MySQL nor MariaDB Connector/C offer an API function to detect the type of the connector, detection is a little bit more tricky: The option `MYSQL_PROGRESS_CALLBACK` is available in MariaDB C/C only - passing it to mysql_options will result in an error, in case MySQL C/C is used:
+
+```C
+#ifndef MARIADB_BASE_VERSION
+  #define MYSQL_PROGRESS_CALLBACK 5999
+#endif
+
+if (mysql_options(mysql, MYSQL_PROGRESS_CALLBACK, NULL))
+  /* MYSQL_PROGRESS_CALLBACK is not defined in MySQL Connector/C, 
+     therefore mysql_options() will return an error */
+  printf("using MySQL Connector/C\n");
+else
+  printf("using MariaDB Connector/C\n");
+```
 
