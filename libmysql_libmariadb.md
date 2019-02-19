@@ -105,8 +105,8 @@ Both MySQL and MariaDB Connector/C support secure connection using the TLS proto
 
 ### General advice
 * Consider structures to be opaque
-** don't access internal members, e.g. like `mysql->reconnect`
-** instead use mysql_optionsv/mysql_get_optionsv for setting or retrieving information
+* * don't access internal members, e.g. like `mysql->reconnect`
+* * instead use mysql_optionsv/mysql_get_optionsv for setting or retrieving information
 * If there is no api function or option available for retrieving internal information, file a task in Jira system
 * Don't include other files than `mysql.h` (unless you need some special API like dynamic columns or you're writing a client plugin using the client plugin interface)
 
@@ -130,7 +130,7 @@ if (strstr(mysql->server_version, "MariaDB") ||
     strstr(mysql->server_version, "-maria-"))
   printf("Connected to a MariaDB server\n");
 ```
-#### MySQL or MariaDB Connector/C
+#### MySQL or MariaDB Connector/C ?
 Due to some differences an application often needs to check which connector is in use.
 
 ##### Detecting Connector at compile time
@@ -143,7 +143,7 @@ The simplest solution to detect the type of connector at compile time is to chec
   const char *client_library= "MySQL Connector/C";
 #endif
 ```
-##### Detecting Connector at run time
+##### Detecting Connector type at run time
 Since neither MySQL nor MariaDB Connector/C offer an API function to detect the type of the connector, detection is a little bit more tricky: The option `MYSQL_PROGRESS_CALLBACK` is available in MariaDB C/C only - passing it to mysql_options will result in an error, in case MySQL C/C is used:
 
 ```C
