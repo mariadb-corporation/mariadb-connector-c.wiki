@@ -158,4 +158,44 @@ if (mysql_options(mysql, MYSQL_PROGRESS_CALLBACK, NULL))
 else
   printf("using MariaDB Connector/C\n");
 ```
+## Building an application with MariaDB Connector/C
 
+### Include files
+
+#### How to find MariaDB include files
+
+##### Windows
+For Microsoft Windows Platforms MariaDB Connector/C doesn't provide configuration tools, in the default installation the files will always installed at the same location.
+
+The windows default installation (using MariaDB Connector/C MSI package) installs the include files in folder
+`\ProgramFiles\MariaDB\MariaDB Connector/C 64-bit\include` (or for 32-bit installation in `\ProgramFiles\MariaDB\MariaDB Connector/C 32-bit\include`.
+
+##### Posix
+On Posix platforms you can either use the `mariadb_config` utility which is located in the binary folder of your MariaDB Connector/C installation, or you can use the pkg-config command of your distribution, e.g.
+
+```
+$> mariadb_config --include
+-I/usr/local/include/mariadb
+```
+
+```
+$> pkg-config  libmariadb --cflags
+-I/usr/local/include/mariadb
+```
+
+#### General includes
+For using MariaDB Connector/C from your application, only the include file `mysql.h` is required.
+
+#### Error handling
+If you don't want to deal with numbers but also with the error code definitions, you need to include `errmsg.h` for client errors and `mysqld_error.h` for server errors. Latter one might not contain the latest server error codes, e.g. if you're using MySQL Connector/C from 10.2 server package it will not contain 10.3 or 10.4 error codes. It will also not contain all error codes from MySQL Server.
+
+#### MariaDB extensions
+Some special and not widely used extensions like the asynchronous API have their own include files which are not automatically included by `mysql.h`.
+
+|Extension|required include files|
+|--|--|
+|Dynamic column API|`mariadb_dyncol.h`|
+|Asynchronous/non blocking API|`mariadb_async.h`|
+
+#### Client plugins
+If you want to develop a client plugin (e.g. for authentication or connection handling) the plugin code must include `mysql/client_plugin.h`.
