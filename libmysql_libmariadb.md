@@ -183,6 +183,8 @@ $> pkg-config  libmariadb --cflags
 -I/usr/local/include/mariadb
 ```
 
+If you're using a different compiler than gcc or clang, you might need to adjust the include option for the compiler.
+
 #### General includes
 For using MariaDB Connector/C from your application, only the include file `mysql.h` is required.
 
@@ -199,3 +201,30 @@ Some special and not widely used extensions like the asynchronous API have their
 
 #### Client plugins
 If you want to develop a client plugin (e.g. for authentication or connection handling) the plugin code must include `mysql/client_plugin.h`.
+
+### Linking your application against MariaDB Connector/C
+
+#### Windows
+For static linking the library `libmariadb.lib` is required, for dynamic linking use `libmariadb.dll`. Using the MSI installer these libraries can be found in the lib directory of your MariaDB Connector/C installation.
+
+Unless you use the experimental plugin `remote_io` (which requires the curl library) there are no dependencies to other libraries than the Windows system libraries.
+
+#### Posix
+
+To detect library path and the required libraries use `mariadb_config` or `pkg_config` command:
+
+```
+$ mariadb_config --libs
+-L/usr/local/lib/mariadb/ -lmariadb -ldl -lm -lpthread -lssl -lcrypto
+$ pkg-config libmariadb --libs
+-L/usr/local/lib/mariadb/ -lmariadb -ldl -lm -lpthread -lssl -lcrypto
+```
+
+Both programs will return the location of the MariaDB Connector/C library (-L), the library name (-lmariadb) and the depending libraries.
+
+To use the static library extract the library path from mariadb_config output or specify the option `--libs-only-L` when running the pkg-config command and append libmariadbclient.a to the path.
+
+Example using gcc:
+```gcc -o my_test my_test.o -L/usr/local/lib/mariadb/libmariadbclient.a```
+
+Depending on the configuration you might need to also link against the libraries returned by --libs option.
