@@ -6,3 +6,4 @@
 - [Prepared Statement API reference](ps_api)
 - [Replication/Binlog API reference](binlog_api)
 - [Building client applications](build_client_apps)
+- [MySQL Connector/C (libmysql) compatibility](libmysql_compat)
