@@ -51,7 +51,7 @@ Connector/C 3.0 supports the following plugins:
 |OLDPASSWORD|Authentication|static|Pre. 4.1 authentication (deprecated)|
 |NATIVE|Authentication|static|Default authentication|
 |CLEARTEXT|Authentication|dynamic|Sends password without hashing or encryption|
-|AUTH_GSSAPI|Authentication|dynamic|Kerberos/GSSAPI authentication plugin|
+|AUTH_GSSAPI_CLIENT|Authentication|dynamic|Kerberos/GSSAPI authentication plugin|
 |SHA256_PASSWORD|Authentication|dynamic|SHA256 password authentication plugin|
 |AURORA|Connection|OFF|Fail over plugin for Aurora (experimental)
 |REPLICATION|Connection|OFF|Replication/fail over plugin (experimental)|
