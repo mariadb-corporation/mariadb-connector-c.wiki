@@ -2,7 +2,7 @@
 
 ### Windows
 * Visual Studio 2013 or newer (older versions of Visual Studio may also work but have not been tested).
-* cmake 2.8.12 or newer, available from the [Cmake Website](http://www.cmake.org)[
+* cmake 2.8.12 or newer, available from the [Cmake Website](http://www.cmake.org)
 * for Connector/C 2.x: OpenSSL libraries and include files.
 * for Connector/C 3.0 remote-io plugin: [Curl libraries and include files](https://curl.haxx.se)
 
