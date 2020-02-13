@@ -13,7 +13,7 @@ MARIADB_RPL *mariadb_rpl_init(MYSQL *mysql)
 Allocates and initializes a replication handle.
 
 ## Parameter
-* `mysql` - A connection hadle which was previously connected by [mysql_real_connect()](mysql_real_connect).
+* `mysql` - A connection handle which was previously connected by [mysql_real_connect()](mysql_real_connect).
 
 ## Return value
 A replication handle or NULL on error.
