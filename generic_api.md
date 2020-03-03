@@ -49,6 +49,8 @@
 * [mysql_select_db](mysql_select_db) - selects a database as default
 * [mysql_server_end](mysql_server_end) - Called when finished using MariaDB Connector/C 
 * [mysql_server_init](mysql_server_init) - Initializes library
+* [mysql_session_track_get_first](mysql_session_track_get_first) - Retrieves first session status change information 
+* [mysql_session_track_get_next](mysql_session_track_get_next) - Retrieves the next session status change information
 * [mysql_ssl_set](mysql_ssl_set) - Set TLS/SSL options
 * [mysql_store_result](mysql_store_result) - returns a buffered result set
 * [mysql_use_result](mysql_use_result) - returns an unbuffered result set
