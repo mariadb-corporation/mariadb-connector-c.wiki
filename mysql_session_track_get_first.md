@@ -25,10 +25,10 @@ Further data needs to be obtained by calling [mysql_session_track_get_next()](my
 ### Parameter
 * `mysql` - mysql handle, which was previously allocated by [mysql_init()](mysql_init) and connected by [mysql_real_connect()](mysql_real_connect).
 * `type` - type of information. Valid values are
-** `SESSION_TRACK_SYSTEM_VARIABLES`
-** `SESSION_TRACK_SCHEMA`
-** `SESSION_TRACK_STATE_CHANGE`
-** `SESSION_TRACK_GTIDS` (unsupported)
+  * `SESSION_TRACK_SYSTEM_VARIABLES`
+  * `SESSION_TRACK_SCHEMA`
+  * `SESSION_TRACK_STATE_CHANGE`
+  * `SESSION_TRACK_GTIDS` (unsupported)
 * `data` - pointer to data, which must be declared as `const char *`
 * `length` - pointer to a `size_t` variable, which will contain the length of data
 
