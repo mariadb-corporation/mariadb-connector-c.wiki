@@ -35,7 +35,7 @@ Establishes a connection to a database server.
 | `CLIENT_LOCAL_FILES` | Allows LOAD DATA LOCAL statements
 | `CLIENT_MULTI_STATEMENTS` | Allows the client to send multiple statements in one command. Statements will be divided by a semicolon.
 | `CLIENT_MULTI_RESULTS` | Indicates that the client is able to handle multiple result sets from stored procedures or multi statements. This option will be automatically set if CLIENT_MULTI_STATEMENTS is set.
-| `CLIENT_REMEMBER_OPTIONS` | Rembers options passed to [mysql_optionsv()](mysql_optionsv) if a connect attempt failed. If MYSQL_OPTIONS_RECONNECT option was set to true, options will be saved an used for reconnection.
+| `CLIENT_REMEMBER_OPTIONS` | Rembers options passed to [mysql_optionsv()](mysql_optionsv) if a connect attempt failed. If MYSQL_OPTIONS_RECONNECT option was set to true, options will be saved and used for reconnection.
 ## Return value
 returns a connection handle (same as passed for 1st parameter) or NULL on error. On error, please check [mysql_errno()](mysql_errno) and [mysql_error()](mysql_error) functions for more information.
 
