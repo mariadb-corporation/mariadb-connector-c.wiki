@@ -19,7 +19,7 @@ Returns zero on success, nonzero if an error occurred.
 
 ## Notes
 * The function [mysql_stmt_more_results()](mysql_stmt_more_results) indicates if further result sets are available.
-* If the execution of a stored procedure produced multiple result sets the return value of [mysql_stmt_errno()](mysql_stmt_errno]]/error() might change and there will be no result set available.
+* If the execution of a stored procedure produced multiple result sets the return value of [mysql_stmt_errno()](mysql_stmt_errno)/error() might change and there will be no result set available.
 
 
 ## See also
