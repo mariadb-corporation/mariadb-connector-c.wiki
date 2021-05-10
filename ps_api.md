@@ -31,6 +31,7 @@ Opposed to the text protocol where all values are transferred as strings, prepar
 * [mysql_stmt_init](mysql_stmt_init) - Initializes a prepared statement.
 * [mysql_stmt_insert_id](mysql_stmt_insert_id) - Get the auto generated id from previously executed prepared 
 statement.
+* [mysql_stmt_more_results](mysql_stmt_more_results) - Indicates if one or more results from a previously executed prepared statement are available
 * [mysql_stmt_next_result](mysql_stmt_next_result) - Returns next prepared statement result set
 * [mysql_stmt_num_rows](mysql_stmt_num_rows) - Returns the number of rows in a prepared statement result set.
 * [mysql_stmt_param_count](mysql_stmt_param_count) - Returns the number of parameter for the given statement. 
