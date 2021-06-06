@@ -37,6 +37,8 @@
 * [mysql_next_result](mysql_next_result) - prepares next result set
 * [mysql_num_fields](mysql_num_fields) - Returns number of fields in a result set 
 * [mysql_num_rows](mysql_num_rows) - Returns number of rows in a result set.
+* [mysql_options4](mysql_options4) - Used to set extra connect options and affect behavior of a connection
+* [mysql_options](mysql_options) - Used to set extra connect options and affect behavior of a connection
 * [mysql_optionsv](mysql_optionsv) - Used to set extra connect options and affect behavior of a connection
 * [mysql_ping](mysql_ping) - checks if the connection between client and server is working
 * [mysql_query](mysql_query) - executes a null terminated statement string
