@@ -2,6 +2,7 @@
 
 * [mariadb_cancel](mariadb_cancel) - Immediately aborts a connection
 * [mariadb_connection](mariadb_connection) - Check if the client is connected to a MariaDB database server
+* [mariadb_field_attr](mariadb_field_attr) - Returns extended metadata information for pluggable field types
 * [mariadb_get_infov](mariadb_get_infov) - retrieves generic or connection releated information
 * [mariadb_reconnect](mariadb_reconnect) - reconnects to a server
 * [mysql_affected_rows](mysql_affected_rows) - returns the number of rows affected by the last operation
@@ -28,6 +29,7 @@
 * [mysql_get_proto_info](mysql_get_proto_info) - Returns protocol version number
 * [mysql_get_server_info](mysql_get_server_info) - Returns server version as string
 * [mysql_get_server_version](mysql_get_server_version) - returns numeric server version 
+* [mysql_get_socket](mysql_get_ssl_cipher) - returns the socket descriptor for current connection
 * [mysql_get_ssl_cipher](mysql_get_ssl_cipher) - returns the cipher suite in use
 * [mysql_hex_string](mysql_hex_string) - create a hexadecimal string
 * [mysql_info](mysql_info) - provides information about the last executed statement
