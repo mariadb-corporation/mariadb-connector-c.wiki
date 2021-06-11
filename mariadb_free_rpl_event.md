@@ -1,5 +1,5 @@
 ## Name
-mariadb_rpl_free_event - free event memory
+mariadb_free_rpl_event - free event memory
 
 ## Synopsis
 ```C
@@ -15,4 +15,4 @@ Frees event memory.
 * `event` - An event handle which was previously obtained by [mariadb_rpl_fetch()](mariadb_rpl_fetch).
 
 ## History
-`mariadb_rpl_free_event` was added in MariaDB Connector/C 3.1.0
+`mariadb_free_rpl_event` was added in MariaDB Connector/C 3.1.0
