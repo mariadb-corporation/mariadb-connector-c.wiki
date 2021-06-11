@@ -35,6 +35,7 @@
 * [mysql_hex_string](mysql_hex_string) - create a hexadecimal string
 * [mysql_info](mysql_info) - provides information about the last executed statement
 * [mysql_init](mysql_init) - Prepares and initializes a ```MYSQL``` structure
+* [mysql_insert_id](mysql_insert_id) - Returns auto generated ID.
 * [mysql_kill](mysql_kill) - Kills a connection
 * [mysql_more_results](mysql_more_results) - indicates if one or more results are available 
 * [mysql_next_result](mysql_next_result) - prepares next result set
