@@ -24,6 +24,7 @@ Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Con
 * [mariadb_dyncol_get_num](mariadb_dyncol_get_num) - Get value of a column with given number
 * [mariadb_dyncol_has_names](mariadb_dyncol_has_names) - Checks if dynamic column uses named keys
 * [mariadb_dyncol_init](mariadb_dyncol_init) - Initializes a dynamic column
+* [mariadb_dyncol_json](mariadb_dyncol_json) - Get content of a dynamic column in JSON format
 * [mariadb_dyncol_list_json](mariadb_dyncol_list_json) - Get content of a dynamic column in JSON format
 * [mariadb_dyncol_list_named](mariadb_dyncol_list_named) - Lists columns in a dynamic column
 * [mariadb_dyncol_list_num](mariadb_dyncol_list_num) - Lists columns in a dynamic column
