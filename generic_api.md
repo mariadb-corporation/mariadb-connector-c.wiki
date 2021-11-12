@@ -1,6 +1,7 @@
 ## Generic API Reference
 
 * [mariadb_cancel](mariadb_cancel) - Immediately aborts a connection
+* [mariadb_connect](mariadb_connect) - Connect using a connection string
 * [mariadb_connection](mariadb_connection) - Check if the client is connected to a MariaDB database server
 * [mariadb_field_attr](mariadb_field_attr) - Returns extended metadata information for pluggable field types
 * [mariadb_get_infov](mariadb_get_infov) - retrieves generic or connection releated information
