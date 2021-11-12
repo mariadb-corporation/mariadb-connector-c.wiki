@@ -21,6 +21,8 @@ Returns a MYSQL * handle or NULL on error.
 - The connection string must contain at least one semicolon, otherwise
 it wil be interpreted as hostname. 
 - Unknown or invalid keys will be ignored
+- `mariadb_connect` is not a function, but a macro which maps to mysql_real_connect:
+```#define mariadb_connect(mysql, conn_str) mysql_real_connect((mysql),(conn_str), NULL, NULL, NULL, 0, NULL, 0)```
 
 ## Example
 ```
