@@ -18,7 +18,7 @@ Establishes a connection to a database server.
 
 ### Parameter
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init)
-* `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol.
+* `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol. Since version 3.3.0 is is also possible to provide a list of hosts for providing simple fail over in case of one or more hosts are not available.
 * `user` - the user name.
 * `passwd` - If provided or NULL, the server will attempt to authenticate the user against those user records which have no password only. This allows one username to be used with different permissions (depending on if a password as provided or not).
 * `db` - if provided will specify the default database to be used when performing queries.
@@ -43,6 +43,19 @@ returns a connection handle (same as passed for 1st parameter) or NULL on error.
 * The password doesn't need to be encrypted before executing mysql_real_connect(). This will be handled in the client server protocol.
 * The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
 * mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
+* host parameter may contain multiple host/port combinations (supported since version 3.3.0). The following syntax is required:  
+    - hostname and port must be seperated by a colon (:)
+    - IPv6 addresses must be enclosed within square brackets
+    - hostname:port pairs must be be seperated by a comma (,)
+    - if only one host:port was specified, the host string needs to end
+      with a comma.
+    - if no port was specified, the default port will be used.
+    
+    **Examples for failover host string:**
+    
+    `host=[::1]:3306,192.168.0.1:3306,test.example.com`
+
+     `host=127.0.0.1:3306,`
 
 ## See also
 * [mysql_init()](mysql_init)
