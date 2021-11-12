@@ -44,6 +44,7 @@ In addition to the specified group MariaDB Connector/C will process options from
 | bind-address |  string | Bind to a specific address 
 | character-sets-dir |  string | not in use
 | compress |  boolean(0/1) | Use compressed protocol
+| connection | string | A connection string as described in [mariadb_connect()](../mariadb_connect) function.
 | connect-timeout |  numeric | Connection timeout
 | database |  string | Default database (schema)
 | debug |  string | not in use
