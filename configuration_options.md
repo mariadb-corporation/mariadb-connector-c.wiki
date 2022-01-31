@@ -55,5 +55,5 @@ MariaDB Connector/C supports the following plugins:
 |SHA256_PASSWORD|Authentication|dynamic|SHA256 password authentication plugin|
 |CACHING_SHA2_PASSWORD|Authentication|dynamic|SHA256 password authentication with server side caching|
 |CLIENT_ED25519|Authentication|dynamic|ED25519 user authentication
-|ZLLIB|Compression|static|ZLIB compression (added in C/C 3.3.0)
-|ZSTD|Compression|static|ZStandard compression (added in C/C 3.3.0)
+|ZLLIB|Compression|static|ZLIB compression (added in version 3.3.0)
+|ZSTD|Compression|static|ZStandard compression (added in version 3.3.0)
