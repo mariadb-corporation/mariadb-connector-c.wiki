@@ -44,9 +44,9 @@ MariaDB Connector/C supports the following plugins:
 
 | Plugin | Type | Default | Description |
 |-|-|-|-
-|SOCKET|IO|static|plugin for client server communication via socket|
-|SHMEM|IO|static|plugin for client server communication via shared memory|
-|NPIPE|IO|static|plugin for client server communication via named pipe|
+|SOCKET|IO|static|plugin for client server communication via unix socket (Posix platforms only)|
+|SHMEM|IO|static|plugin for client server communication via shared memory (Windows only)|
+|NPIPE|IO|static|plugin for client server communication via named pipe (Windows only)|
 |DIALOG|Authentication|dynamic|Authentication for user input, e.g.  for PAM authentication|
 |OLDPASSWORD|Authentication|static|Pre. 4.1 authentication (deprecated)|
 |NATIVE|Authentication|static|Default authentication|
