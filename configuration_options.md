@@ -40,7 +40,7 @@ Beginning with C/C 3.0.4
 `cmake .. -DCLIENT_PLUGIN_{PLUGIN_NAME}=[STATIC|DYNAMIC|OFF]`
 
 
-Connector/C 3.0 supports the following plugins:
+MariaDB Connector/C supports the following plugins:
 
 | Plugin | Type | Default | Description |
 |-|-|-|-
@@ -53,5 +53,7 @@ Connector/C 3.0 supports the following plugins:
 |CLEARTEXT|Authentication|dynamic|Sends password without hashing or encryption|
 |AUTH_GSSAPI_CLIENT|Authentication|dynamic|Kerberos/GSSAPI authentication plugin|
 |SHA256_PASSWORD|Authentication|dynamic|SHA256 password authentication plugin|
-|AURORA|Connection|OFF|Fail over plugin for Aurora (experimental)
-|REPLICATION|Connection|OFF|Replication/fail over plugin (experimental)|
+|CACHING_SHA2_PASSWORD|Authentication|dynamic|SHA256 password authentication with server side caching|
+|CLIENT_ED25519|Authentication|dynamic|ED25519 user authentication
+|ZLLIB|Compression|static|ZLIB compression (added in C/C 3.3.0)
+|ZSTD|Compression|static|ZStandard compression (added in C/C 3.3.0)
