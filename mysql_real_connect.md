@@ -18,7 +18,7 @@ Establishes a connection to a database server.
 
 ### Parameter
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init)
-* `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol. Since version 3.3.0 is is also possible to provide a comma separated list of hosts for providing simple fail over in case of one or more hosts are not available.
+* `host` - can be either a host name or an IP address. Passing the NULL value or the string "localhost" to this parameter, the local host is assumed. When possible, pipes will be used instead of the TCP/IP protocol. Since version 3.3.0 it is also possible to provide a comma separated list of hosts for simple fail over in case of one or more hosts are not available.
 * `user` - the user name.
 * `passwd` - If provided or NULL, the server will attempt to authenticate the user against those user records which have no password only. This allows one username to be used with different permissions (depending on if a password as provided or not).
 * `db` - if provided will specify the default database to be used when performing queries.
