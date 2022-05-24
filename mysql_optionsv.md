@@ -61,7 +61,7 @@ MariaDB Connector/C will not read the configuration by default. If `MYSQL_READ_D
 * [client-server]
 * [client-mariadb]
 * `MYSQL_READ_DEFAULT_GROUP`\
-Read options from the named group from [config_files()](default configuration file) or the file specified with MYSQL_READ_DEFAULT_FILE.
+Read options from the named group from [default configuration file](config_files) or the file specified with MYSQL_READ_DEFAULT_FILE.
 * `MYSQL_REPORT_DATA_TRUNCATION`\
 Enable or disable reporting data truncation errors for prepared statements.
 * `MYSQL_OPT_BIND`\
