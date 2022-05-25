@@ -73,7 +73,7 @@ the following constants:
 #### enum mysql_enum_shutdown_level
 
 `enum mysql_enum_shutdown_level` is used as a parameter in
-[mysql_server_shutdown()](mysql_server_shutdown) and has the
+[mysql_shutdown()](mysql_shutdown) and has the
 following constants:
 
   - SHUTDOWN_DEFAULT
@@ -114,7 +114,7 @@ statements bulk operations.
 #### Field Flags
 
 The following field flags are used in
-[MYSQL_FIELD](mariadb-connectorc-data-structures/#mysql_field)
+[MYSQL_FIELD](datastructures/#mysql_field)
 structure.
 |                          |       |                                                                  |
 | ------------------------ | ----- | ---------------------------------------------------------------- |

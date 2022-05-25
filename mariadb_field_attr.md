@@ -23,7 +23,7 @@ Returns zero on success or non zero if the field doesn't provide extended metada
 
 ## Notes
 * Pluggable field type support is available in MariaDB server version 10.5.2 and later
-* To check if the server supports pluggable field types, check the extended server capabilities which can be obtained by api function [mariadb_get_info()](mariadb_get_info)
+* To check if the server supports pluggable field types, check the extended server capabilities which can be obtained by api function [mariadb_get_infov()](mariadb_get_infov)
 
 ## Example
 ```C
@@ -63,6 +63,6 @@ mariadb_field_attr was added in MariaDB Connector/C 3.1.8
 ## See also
 * [mysql_store_result()](mysql_store_result)
 * [mysql_use_result()](mysql_use_result)
-* [mariadb_get_info()](mariadb_get_info)
+* [mariadb_get_infov()](mariadb_get_infov)
 * [mysql_fetch_fields()](mysql_fetch_fields)
 

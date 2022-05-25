@@ -29,5 +29,5 @@ Returns `ER_DYNCOL_OK` on success, otherwise an error.
 * The `column_keys` and `values` arrays will be allocated by `mariadb_dyncol_unpack()` and must be freed by application.
 
 ## See also
-* [mariadb_dyncol_get()](mariadb_dyncol_get)
+* [mariadb_dyncol_getnamed()](mariadb_dyncol_getnamed)
 * [mariadb_dyncol_list()](mariadb_dyncol_list)

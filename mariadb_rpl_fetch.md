@@ -19,10 +19,10 @@ Fetches one event from the replication stream
 An event handle or NULL if EOF packet was received.
 
 ## Notes
-Event memory needs to be freed by calling [mariadb_rpl_free_event()](mariadb_rpl_free_event).
+Event memory needs to be freed by calling [mariadb_free_rpl_event()](mariadb_free_rpl_event).
 
 ## See also
-* [mariadb_rpl_free_event()](mariadb_rpl_free_event)
+* [mariadb_free_rpl_event()](mariadb_free_rpl_event)
 
 ## History
 `mariadb_rpl_fetch` was added in MariaDB Connector/C 3.1.0

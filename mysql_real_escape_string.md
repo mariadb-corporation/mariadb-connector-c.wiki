@@ -24,5 +24,4 @@ This function is used to create a legal SQL string that you can use in an SQL st
 Returns the length of the encoded (to) string.
 
 ## See also
-* [mysql_escape_string()](mysql_escape_string)
 * [mysql_hex_string()](mysql_hex_string)

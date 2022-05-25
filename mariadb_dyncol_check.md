@@ -18,4 +18,4 @@ The function `mariadb_dyncol_check()` checks if a dynamic column has correct for
 Returns `ER_DYNCOL_OK` if the dynamic column has correct format, otherwise `ER_DYNCOL_FORMAT`.
 
 ## See also
-* [mariadb_dyncol_count()](mariadb_dyncol_count)
+* [mariadb_dyncol_column_count()](mariadb_dyncol_column_count)

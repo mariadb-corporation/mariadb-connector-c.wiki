@@ -12,7 +12,7 @@ MYSQL_RES * mysql_store_result(MYSQL * mysql);
 Returns a buffered resultset from the last executed query.
 ### Notes
 
-* [mysql_field_count()](imysql_field_count) indicates if there will be a result set available.
+* [mysql_field_count()](mysql_field_count) indicates if there will be a result set available.
 * The memory allocated by mysql_store_result() needs to be released by calling the function [mysql_free_result()](mysql_free_result).
 
 ### Parameters
