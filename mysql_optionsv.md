@@ -84,6 +84,10 @@ This option is used by connection handler plugins and indicates that the current
 * `MYSQL_OPT_CAN_HANDLE_EXPIRED_PASSWORDS`\
 If this option is set, the client indicates that it will be able to handle expired passwords by setting the `CLIENT_CAN_HANDLE_EXPIRED_PASSWORDS` capability flag. If the password has expired and `CLIENT_CAN_HANDLE_EXPIRED_PASSWORDS` is set, the server will not return an error when connecting, but put the connection in sandbox mode, where all commands will return error 1820 (`ER_MUST_CHANGE_PASSWORD`) unless a new password was set. This option was added in MariaDB Connector/C 3.0.4
 
+### Replication/Binlog API options
+* `MARIADB_OPT_RPL_REGISTER_REPLICA`\
+Specifies host name and port for Binlog/API. When this option was set, rpl_open() will register replica with server_id, host and  port to the connected server. This information can be retrieved by `SHOW SLAVE STATUS` command. This option was added in version 3.3.1
+
 ### TLS/SSL and Security options
 * `MYSQL_OPT_SSL_KEY`\
 Specify the name of a key for a secure connection. If the key is protected with a passphrase, the passphrase needs to be specified with `MARIADB_OPT_PASSPHRASE` option.
