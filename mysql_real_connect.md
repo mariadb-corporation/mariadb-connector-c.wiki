@@ -35,7 +35,7 @@ Establishes a connection to a database server.
 | `CLIENT_LOCAL_FILES` | Allows LOAD DATA LOCAL statements
 | `CLIENT_MULTI_STATEMENTS` | Allows the client to send multiple statements in one command. Statements will be divided by a semicolon.
 | `CLIENT_MULTI_RESULTS` | Indicates that the client is able to handle multiple result sets from stored procedures or multi statements. This option will be automatically set if CLIENT_MULTI_STATEMENTS is set.
-| `CLIENT_REMEMBER_OPTIONS` | Rembers options passed to [mysql_optionsv()](mysql_optionsv) if a connect attempt failed. If MYSQL_OPTIONS_RECONNECT option was set to true, options will be saved and used for reconnection.
+| `CLIENT_REMEMBER_OPTIONS` | Remembers options passed to [mysql_optionsv()](mysql_optionsv) if a connect attempt failed. If MYSQL_OPTIONS_RECONNECT option was set to true, options will be saved and used for reconnection.
 ## Return value
 returns a connection handle (same as passed for 1st parameter) or NULL on error. On error, please check [mysql_errno()](mysql_errno) and [mysql_error()](mysql_error) functions for more information.
 
@@ -44,9 +44,9 @@ returns a connection handle (same as passed for 1st parameter) or NULL on error.
 * The connection handle can't be reused for establishing a new connection. It must be closed and reinitialized before.
 * mysql_real_connect() must complete successfully before you can execute any other API functions beside [mysql_optionsv()](mysql_optionsv).
 * host parameter may contain multiple host/port combinations (supported since version 3.3.0). The following syntax is required:  
-    - hostname and port must be seperated by a colon (:)
+    - hostname and port must be separated by a colon (:)
     - IPv6 addresses must be enclosed within square brackets
-    - hostname:port pairs must be be seperated by a comma (,)
+    - hostname:port pairs must be be separated by a comma (,)
     - if only one host:port was specified, the host string needs to end
       with a comma.
     - if no port was specified, the default port will be used.

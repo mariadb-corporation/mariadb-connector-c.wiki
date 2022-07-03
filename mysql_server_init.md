@@ -19,7 +19,7 @@ All parameters are unused, they only exist for compatibility reasons.
 
 ### Notes
 * Call [mysql_server_end()](mysql_server_end) to clean up after completion.
-* If the library was not explicetly initialized by `mysql_server_init()` any call to [mysql_init()](mysql_init) will automatically initialize the library.
+* If the library was not explicitly initialized by `mysql_server_init()` any call to [mysql_init()](mysql_init) will automatically initialize the library.
 * `mysql_library_init()` is an alias for `mysql_server_init()`
 
 ## Return value

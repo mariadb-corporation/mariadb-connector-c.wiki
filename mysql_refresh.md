@@ -16,7 +16,7 @@ Flushes different types of information stored on the server. The bit-masked para
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init) and connected by [mysql_real_connect()](mysql_real_connect).
 * `options` - a bit masked composed integer. See below.
 
-`options` can be any combinationation of the following flags:
+`options` can be any combination of the following flags:
 
 | Option | Description |
 |-|-|

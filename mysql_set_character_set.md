@@ -21,7 +21,7 @@ Sets the default [data-types-character-sets-and-collations()](character set]] fo
 
 
 ## Return value
-Zero on success, non zero if an error occured
+Zero on success, non zero if an error occurred
 
 ## Supported character sets
 The client library supports the following character sets:

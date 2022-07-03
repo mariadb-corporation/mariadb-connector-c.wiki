@@ -19,7 +19,7 @@ Returns a buffered resultset from the last executed query.
 * `mysql` is a connection identifier, which was previously allocated by [mysql_init()](mysql_init) and connected by [mysql_real_connect()](mysql_real_connect).
 
 ### Return value
-Returns a buffered result set or NULL in case an error occured or if the query didn't return data (e.g. when executing an INSERT, UPDATE, DELETE or REPLACE statement).
+Returns a buffered result set or NULL in case an error occurred or if the query didn't return data (e.g. when executing an INSERT, UPDATE, DELETE or REPLACE statement).
 ## See also
 * [mysql_free_result()](mysql_free_result)
 * [mysql_use_result()](mysql_use_result)

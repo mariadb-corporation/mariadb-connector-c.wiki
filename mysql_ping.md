@@ -21,7 +21,7 @@ This function can be used by clients that remain idle for a long while, to check
 
 
 ## Return value
-Returns zero on success, nonzero if an error occured.
+Returns zero on success, nonzero if an error occurred.
 
 ## See also
 * [mysql_optionsv()](mysql_optionsv)

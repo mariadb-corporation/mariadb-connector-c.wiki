@@ -1,7 +1,7 @@
 ## API Reference
 
 * [mariadb_cancel()](mariadb_cancel) - Immediately aborts a connection
-* [mariadb_get_infov()](mariadb_get_infov) - retrieves generic or connection releated information
+* [mariadb_get_infov()](mariadb_get_infov) - retrieves generic or connection related information
 * [mariadb_reconnect()](mariadb_reconnect) - Reconnects to a server
 * [mysql_affected_rows()](mysql_affected_rows) - Returns the number of rows affected by the last operation
 * [mysql_autocommit()](mysql_autocommit) - Toggles autocommit

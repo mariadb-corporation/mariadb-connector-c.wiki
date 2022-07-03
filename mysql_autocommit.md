@@ -23,7 +23,7 @@ Toggles autocommit mode on or off for the current database connection. Autocommi
 ### SQL
 
 ```SQL
-# Turn of autocmmit
+# Turn off autocommit
 SET AUTOCOMMIT=0;
 
 # Retrieve autocommit

@@ -1,5 +1,5 @@
 ## Name
-mysql_send_query - sends a SQL statement without waiting for server reponse
+mysql_send_query - sends a SQL statement without waiting for server response
 
 ## Synopsis
 ```C

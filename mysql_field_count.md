@@ -18,7 +18,7 @@ Returns the number of columns for the most recent statement on the connection re
 The  `mysql_field_count()` function should be used to determine if there is a result set available.
 
 ## Return value:
-The number of columns for the most recent statemet. The value is zero, if the statemet didn't produce a result set.
+The number of columns for the most recent statement. The value is zero, if the statement didn't produce a result set.
 
 ## See also
 * [mysql_store_result()](mysql_store_result)

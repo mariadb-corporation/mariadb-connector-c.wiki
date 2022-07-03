@@ -11,6 +11,8 @@ int mysql_shutdown(MYSQL * mysql,
 
 
 ## Description
+This function is deprecated. Instead please use SQL `SHUTDOWN` command.
+
 Sends a shutdown message to the server. 
 
 ## Parameter
@@ -22,6 +24,8 @@ Sends a shutdown message to the server.
 
 ## Return value
 Returns zero on success, non-zero on failure.
+
+
 
 ## See also
 * [mysql_kill()](mysql_kill)

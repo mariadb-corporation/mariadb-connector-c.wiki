@@ -15,7 +15,7 @@ Returns a string containing the error message for the most recently invoked stat
 * `stmt` - a statement handle, which was previously allocated by [mysql_stmt_init()](mysql_stmt_init).
 
 ## Return value
-* A string describing the last error or an empty string if no error occured.
+* A string describing the last error or an empty string if no error occurred.
 
 ## Notes
 * Client error messages are listed in the `errmsg.h` header file, server error messages are listed in the `mysqld_error.h` header file of the server source distribution.

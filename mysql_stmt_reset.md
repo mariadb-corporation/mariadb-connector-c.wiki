@@ -15,7 +15,7 @@ Resets a prepared statement on client and server to state after prepare.
 * `stmt` - a statement handle, which was previously allocated by [mysql_stmt_init()](mysql_stmt_init). Returns zero on success, nonzero if an error occurred.
 
 ## Return value
-Returns zero on succes, 1 if an error occured.
+Returns zero on success, 1 if an error occurred.
 
 ## Notes
 * `mysql_stmt_reset()` resets the statement on the server, unbuffered result sets and errors. Bindings and stored result sets will not be cleared. The latter one will be cleared when re-executing or closing the prepared statement.

@@ -1,5 +1,5 @@
 ## Name
-mariadb_get_infov - retrieves generic or connection releated information
+mariadb_get_infov - retrieves generic or connection related information
 
 ## Synopsis
 ```C
