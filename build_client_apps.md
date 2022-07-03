@@ -3,7 +3,7 @@
 ## Configuration tools
 
 - [mariadb_config: Configuration settings utility](mariadb_config)
-- [pkg_config: Determing configuration settings with pkg_config](pkg_config)
+- pkg-config: Determing configuration settings with pkg-config
 
 ### Include files
 
@@ -43,6 +43,7 @@ Some special and not widely used extensions like the asynchronous API have their
 |--|--|
 |Dynamic column API|`mariadb_dyncol.h`|
 |Asynchronous/non blocking API|`mariadb_async.h`|
+|Replication/Binlog API|`mariadb_rpl.h`|
 
 #### Client plugins
 If you want to develop a client plugin (e.g. for authentication or connection handling) the plugin code must include `mysql/client_plugin.h`.
