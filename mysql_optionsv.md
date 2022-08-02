@@ -115,7 +115,8 @@ Variadic Parameters:
           - MARIADB_CONST_STRING *value
     
 `
-    
+Note: Specifying a callback function overwrites the internal session tracking function, so API functions mysql_session_track_get_first()/next() can't be used.
+
 An example can be found in unittest/libmariadb/connection.c (test_status_callback)
 
 This options was added in version 3.3.2
