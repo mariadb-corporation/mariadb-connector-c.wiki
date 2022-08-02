@@ -83,7 +83,42 @@ mysql_optionsv(mysql, MARIADB_OPT_USERDATA, (void *)"ssh_user", (void *)ssh_user
 This option is used by connection handler plugins and indicates that the current connection will be used for read operations only.
 * `MYSQL_OPT_CAN_HANDLE_EXPIRED_PASSWORDS`\
 If this option is set, the client indicates that it will be able to handle expired passwords by setting the `CLIENT_CAN_HANDLE_EXPIRED_PASSWORDS` capability flag. If the password has expired and `CLIENT_CAN_HANDLE_EXPIRED_PASSWORDS` is set, the server will not return an error when connecting, but put the connection in sandbox mode, where all commands will return error 1820 (`ER_MUST_CHANGE_PASSWORD`) unless a new password was set. This option was added in MariaDB Connector/C 3.0.4
+* `MARIADB_OPT_STATUS_CALLBACK` \
+Specifies a callback function which will be called whenever the server status changes or the server sent session_track information to the client:
+```C
+mysql_optionsv(mysql, MARIADB_OPT_STATUS_CALLBACK, function, data)
+```
+The callback function must be defined as follows:
+```C    
+    void status_callback(void *data, enum enum_mariadb_status_info type, ..)
+```
+    
+Parameters:
 
+        - data  Pointer passed with registration of callback function
+                (usually a connection handle)
+        - type  Information type  STATUS_TYPE or SESSION_TRACK_TYPE  
+  
+Variadic Parameters:
+
+     if (type == STATUS_TYPE):
+        - server status (unsigned int)
+    
+     if (type == SESSION_TRACK_TYPE)
+        - enum enum_session_state_type track_type - session track type
+    
+        if (track_type == SESSION_TRACK_SYSTEM_VARIABLES)
+          - MARIADB_CONST_STRING *key
+          - MARIADB_CONST_STRING *value
+    
+        else
+          - MARIADB_CONST_STRING *value
+    
+`
+    
+An example can be found in unittest/libmariadb/connection.c (test_status_callback)
+
+This options was added in version 3.3.2
 ### Replication/Binlog API options
 * `MARIADB_OPT_RPL_REGISTER_REPLICA`\
 Specifies host name and port for Binlog/API. When this option was set, rpl_open() will register replica with server_id, host and  port to the connected server. This information can be retrieved by `SHOW SLAVE STATUS` command. This option was added in version 3.3.1
