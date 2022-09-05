@@ -15,7 +15,7 @@ and others
 
 ### Table of Contents
 
-- [Building and Installing](./install.md)
+- [Building and Installing](install)
 - [Building client applications](build_client_apps)
 - [Configuration files](config_files)
 - [MySQL Connector/C (libmysql) compatibility](libmysql_compat)
