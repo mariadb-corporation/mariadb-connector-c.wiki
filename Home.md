@@ -15,19 +15,19 @@ and others
 
 ### Table of Contents
 
-- [Building and Installing](install)
-- [Building client applications](build_client_apps)
-- [Configuration files](config_files)
-- [MySQL Connector/C (libmysql) compatibility](libmysql_compat)
+- [[Building and Installing|install]]
+- [[Building client applications|build_client_apps]]
+- [[Configuration files|config_files]]
+- [[MySQL Connector/C (libmysql) compatibility|libmysql_compat]]
 
 API Reference
 
- - [Data Structures](./datastructures.md)
- - [Types and Definitions](./types.md)
- - [Generic API Reference](generic_api)
- - [Asynchronous (non blocking) API](async_api)
- - [Dynamic columns API reference](dyncol_api)
- - [Prepared Statement API reference](ps_api)
- - [Replication/Binlog API reference](binlog_api)
+ - [[Data Structures|datastructures]]
+ - [[Types and Definitions|types]]
+ - [[Generic API Reference|generic_api]]
+ - [[Asynchronous (non blocking) API|async_api]]
+ - [[Dynamic columns API reference|dyncol_api]]
+ - [[Prepared Statement API reference|ps_api]]
+ - [[Replication/Binlog API reference|binlog_api]]
 
 
