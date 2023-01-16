@@ -179,7 +179,7 @@ If the Performance Schema is disabled, connection attributes will not be stored 
 * `MYSQL_OPT_CONNECT_ATTR_DELETE`\
 Deletes a connection attribute for the given key.
 * `MYSQL_OPT_CONNECT_ATTR_ADD`\
-Adds a key/value pair to connection attributes.
+Adds a key/value pair to connection attributes. The total length of the stored connection attributes is limited to a maximum of 65535 bytes.
 * `MYSQL_OPT_CONNECT_ATTR_RESET`\
 Clears the current list of connection attributes.
 
