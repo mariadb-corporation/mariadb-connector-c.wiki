@@ -18,5 +18,8 @@ Returns the last error message for the most recent binlog function call that can
 ### Notes
 * Client error codes are listed in `errmsg.h` header file, server error codes are listed in `mysqld_error.h` header file of the server source distribution.
 
+### History
+This function was added in MariaDB Connector/C version 3.3.5
+
 ## See also
 * [mariadb_rpl_errno()](mariadb_rpl_errno)
