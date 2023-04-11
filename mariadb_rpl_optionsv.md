@@ -18,6 +18,10 @@ int mariadb_rpl_optionsv(MARIADB_RPL *rpl, enum mariadb_rpl_option option, ...)
 | MARIADB_RPL_START | unsigned long | Start position
 | MARIADB_RPL_SERVER_ID | uint32_t | Server id
 | MARIADB_RPL_FLAGS | uint32_t | Flags
+| MARIADB_RPL_VERIFY_CHECKSUM | uint32_t | Verify CRC32 checksum (option added in version 3.3.5)
+| MARIADB_RPL_PORT | uint32_t | Port of replication client (option added in version 3.3.5)
+| MARIADB_RPL_HOST | char * | Name of replication client (option added in version 3.3.5)
+
 
 ## Return value
 Returns zero on success, non zero on error.
