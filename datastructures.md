@@ -63,7 +63,7 @@ The `MYSQL_BIND` structure is used to provide parameters for prepared statements
 | Type | Member | Description |
 |----|----|----|
 |`unsigned long *`|`length`|Pointer for the length of the buffer (not used for parameters)
-|`my_bool *`|`is_nulll`|Pointer which indicates if column is NULL (not used for parameters)
+|`my_bool *`|`is_null`|Pointer which indicates if column is NULL (not used for parameters)
 |`my_bool *`|`error`|Pointer which indicates if an error occurred
 |`void *`|`buffer`|Data buffer which contains or receives data
 |`char *`|`u.indicator`|Array of indicator variables for bulk operation parameter
