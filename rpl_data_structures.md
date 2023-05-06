@@ -26,21 +26,6 @@ typedef struct st_mariadb_gtid {
 ### MARIADB_RPL
 `MARIADB_RPL` is the generic replication handle, which represents a replication connection and is used by all binlog/replication API calls. The `MARIADB_RPL` structure is considered to be opaque, instead of accessing its internal members you should use the api functions `mariadb_rpl_optionsv` and `mariadb_rpl_get_optionsv`.
 
-```C
-typedef struct st_mariadb_rpl {
-  unsigned int version;
-  MYSQL *mysql;
-  char *filename;
-  uint32_t filename_length;
-  unsigned char *buffer;
-  unsigned long buffer_size;
-  uint32_t server_id;
-  unsigned long start_position;
-  uint32_t flags;
-  uint8_t fd_header_len; /* header len from last format description event */
-  uint8_t use_checksum;
-} MARIADB_RPL;
-```
 
 ## Events
 
@@ -78,6 +63,13 @@ typedef struct st_mariadb_rpl_event
     struct st_mariadb_rpl_uservar_event uservar;
     struct st_mariadb_rpl_rows_event rows;
     struct st_mariadb_rpl_heartbeat_event heartbeat;
+/* Added in version 3.3.5 */
+    struct st_mariadb_rpl_xa_prepare_log_event xa_prepare_log;
+    struct st_mariadb_begin_load_query_event begin_load_query;
+    struct st_mariadb_execute_load_query_event execute_load_query;
+    struct st_mariadb_gtid_log_event gtid_log;
+    struct st_mariadb_start_encryption_event start_encryption;
+    struct st_mariadb_rpl_previous_gtid_event previous_gtid;
   } event;
 } MARIADB_RPL_EVENT;
 ```
@@ -92,6 +84,8 @@ struct st_mariadb_rpl_annotate_rows_event {
 };
 ```
 
+**Note:** This event will be sent only if the client connected with `MARIADB_RPL_BINLOG_SEND_ANNOTATE_ROWS` flag.
+
 #### BINLOG_CHECKPOINT_EVENT
 event_type value= 161 (0xA1)
 
@@ -103,6 +97,7 @@ struct st_mariadb_rpl_checkpoint_event {
 
 #### START_ENCRYPTION_EVENT
 event_type value= 164 (0xA4)
+
 ```C
 struct st_mariadb_rpl_encryption_event {
   char scheme;
@@ -111,8 +106,12 @@ struct st_mariadb_rpl_encryption_event {
 };
 ```
 
+**Note:** Encrypted data can be retrieved only when reading events from a binary log file. If the client connects to a source server, the server will always return unencrypted data.
+
 #### FORMAT_DESCRIPTION_EVENT
 event_type value= 15 (0x0F)
+
+This is a descriptor event that is written to the beginning of a binary log file (at position 4).
 
 ```C
 struct st_mariadb_rpl_format_description_event
@@ -124,8 +123,12 @@ struct st_mariadb_rpl_format_description_event
 };
 ```
 
+`format` is always 4 (since MariaDB 10.0)
+
 #### GTID_EVENT
 event_type value= 162 (0xA2)
+
+For global transaction ID, used to start a new transaction event group.
 
 ```C
 struct st_mariadb_rpl_gtid_event {
@@ -139,6 +142,8 @@ struct st_mariadb_rpl_gtid_event {
 ####  GTID_LIST_EVENT
 event_type value= 163 (0xA3)
 
+Logged in every binary log to record the current replication state. It consists of the last GTID seen for each replication domain.
+
 ```C
 struct st_mariadb_rpl_gtid_list_event {
   uint32_t gtid_cnt;
@@ -149,6 +154,8 @@ struct st_mariadb_rpl_gtid_list_event {
 #### HEARTBEAT_LOG_EVENT
 event_type value= 27 (0x1B)
 
+This event does not appear in the binary log. It is only sent over the network by a source to a replica to let it know that the source is still alive, and is only sent when the source has no binary log events to send to replicas.
+
 ```C
 struct st_mariadb_rpl_heartbeat_event {
   uint32_t timestamp;
@@ -157,6 +164,12 @@ struct st_mariadb_rpl_heartbeat_event {
   uint16_t flags;
 };
 ```
+
+`timestamp`is always 0
+`next_position` always points to last position
+`type` is always 0x1B (Heartbeat event)
+`flags` is always LOG_EVENT_ARTIFICIAL_F (0x20)
+
 #### INTVAR_EVENT
 event_type value=5 (0x05)
 
