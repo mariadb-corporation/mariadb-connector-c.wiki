@@ -63,7 +63,7 @@ typedef struct st_mariadb_rpl_event
     struct st_mariadb_rpl_uservar_event uservar;
     struct st_mariadb_rpl_rows_event rows;
     struct st_mariadb_rpl_heartbeat_event heartbeat;
-/* Added in version 3.3.5 */
+    /* The following events were added in version 3.3.5 */
     struct st_mariadb_rpl_xa_prepare_log_event xa_prepare_log;
     struct st_mariadb_begin_load_query_event begin_load_query;
     struct st_mariadb_execute_load_query_event execute_load_query;
@@ -106,7 +106,7 @@ struct st_mariadb_rpl_encryption_event {
 };
 ```
 
-**Note:** Encrypted data can be retrieved only when reading events from a binary log file. If the client connects to a source server, the server will always return unencrypted data.
+**Note:** Encrypted data can be retrieved only when reading events from a binary log file. If the client connects to a source server, the server will always return unencrypted events.
 
 #### FORMAT_DESCRIPTION_EVENT
 event_type value= 15 (0x0F)
@@ -120,6 +120,8 @@ struct st_mariadb_rpl_format_description_event
   char *server_version;
   uint32_t timestamp;
   uint8_t header_len;
+  /* Added in 3.3.5 */
+  MARIADB_STRING post_header_lengths;
 };
 ```
 
@@ -165,20 +167,27 @@ struct st_mariadb_rpl_heartbeat_event {
 };
 ```
 
-`timestamp`is always 0
-`next_position` always points to last position
-`type` is always 0x1B (Heartbeat event)
-`flags` is always LOG_EVENT_ARTIFICIAL_F (0x20)
+* `timestamp`is always 0
+* `next_position` always points to last position
+* `type` is always 0x1B (Heartbeat event)
+* `flags` is always LOG_EVENT_ARTIFICIAL_F (0x20)
 
 #### INTVAR_EVENT
 event_type value=5 (0x05)
 
+An INTVAR_EVENT is written to the binary log whenever a statement uses an auto_increment value or LAST_INSERT_ID() function.
+
 ```C
 struct st_mariadb_rpl_intvar_event {
-  char type;
   unsigned long long value;
+  uint8_t type;
 };
 ```
+
+Valid values for `type` are:
+* 0x01 LAST_INSERT_ID
+* 0x02 Auto_increment value 
+
 
 #### QUERY_EVENT
 event_type value=2 (0x02)
@@ -193,6 +202,11 @@ struct st_mariadb_rpl_query_event {
   MARIADB_STRING statement;
 };
 ```
+
+**Note:** QUERY_EVENT is written to the binary log if
+* binlog_format of source server was set to STATEMENT (statement based replication)
+* a DDL statement was executed
+* COMMIT related to a non transactional storage engine
 
 #### RAND_EVENT
 event_type value=13 (0x0D)
