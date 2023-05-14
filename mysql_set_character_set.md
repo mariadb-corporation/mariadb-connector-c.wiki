@@ -11,7 +11,7 @@ int mysql_set_character_set(MYSQL * mysql,
 
 
 ## Description
-Sets the default [data-types-character-sets-and-collations()](character set]] for the current connection. Returns zero on success, non-zero on failure.
+Sets the default character setfor the current connection. Returns zero on success, non-zero on failure.
 
 ### Parameters
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init) or [mysql_real_connect()](mysql_real_connect).
