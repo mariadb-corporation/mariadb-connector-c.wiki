@@ -54,6 +54,7 @@
 * [mysql_reset_connection](mysql_reset_connection) - Resets connection and clears session state
 * [mysql_rollback](mysql_rollback) - Rolls back the current transaction
 * [mysql_select_db](mysql_select_db) - selects a database as default
+* [mysql_set_character_set](mysql_set_character_set) - Sets the default client character set
 * [mysql_server_end](mysql_server_end) - Called when finished using MariaDB Connector/C 
 * [mysql_server_init](mysql_server_init) - Initializes library
 * [mysql_session_track_get_first](mysql_session_track_get_first) - Retrieves first session status change information 
