@@ -3,7 +3,7 @@ mysql_use_result - returns an unbuffered result set
 
 ## Synopsis
 ```C
-#include <nysql.h>
+#include <mysql.h>
 
 MYSQL_RES * mysql_use_result(MYSQL * mysql);
 ```

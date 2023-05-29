@@ -55,7 +55,7 @@ Retrieves the timeout for non blocking calls in seconds.
 * ```MARIADB_CONNECTION_CHARSET_INFO```\
 Retrieves character set information for given connection. 
 * ```MARIADB_CONNECTION_CLIENT_CAPABILITIES```\
-Returns the handshak capability flags] of the client.
+Returns the capability flags of the client.
 * ```MARIADB_CONNECTION_ERROR```\
 Retrieves error message for last used command. 
 * ```MARIADB_CONNECTION_ERROR_ID```\

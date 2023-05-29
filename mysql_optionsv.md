@@ -146,7 +146,7 @@ Specify a file which contains one or more SHA1 fingerprints of server certificat
 * `MARIADB_OPT_SSL_PASPHRASE`\
 Specify a passphrase for a passphrase protected client key.
 * `MYSQL_OPT_SSL_VERIFY_SERVER_CERT`\
-Enable (or disable) the verification of the hostname against common name (CN) of the server's host certificate.
+Enable (or disable) the verification of the host name against common name (CN) of the server's host certificate.
 * `MYSQL_SERVER_PUBLIC_KEY`\
 Specifies the name of the file which contains the RSA public key of the database server. The format of this file must be in PEM format. This option is used by the caching_sha2_password plugin and was added in Connector/C 3.1.0
 * `MARIADB_OPT_TLS_CIPHER_STRENGTH`\
@@ -171,7 +171,7 @@ By default, MariaDB Connector/C sends the following connection attributes to the
 * `_os`: operation system
 * _pid: process id
 * `_platform`: e.g. x86 or x64
-* `_server_host`: the hostname (as specified in mysql_real_connect). This attribute was added in Connector/C 3.0.5
+* `_server_host`: the host name (as specified in mysql_real_connect). This attribute was added in Connector/C 3.0.5
 
 **Note:**
 If the Performance Schema is disabled, connection attributes will not be stored on server.
