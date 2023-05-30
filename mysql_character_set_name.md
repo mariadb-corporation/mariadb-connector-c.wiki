@@ -17,5 +17,8 @@ Returns the character set used for the specified connection.
 ## Return value
 The character set name used for the specified connection, or NULL if an error occurred.
 
+## Notes
+This function is deprecated. Instead, use [mariadb_get_infov()](mariadb_get_infov) with option `MARIADB_CONNECTION_CHARSET_INFO`.
+
 ## See also
 * [mysql_set_character_set()](mysql_set_character_set)
