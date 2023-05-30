@@ -22,7 +22,7 @@ Loads and initializes a client plugin. If the plugin was not loaded before, it w
 * `...`  Parameters for plugin initialization
 
 Valid plugin types are:
-MYSQL_CLIENT_AUTHENTICATION_PLUGIN, MARIADB_CLIENT_PVIO_PLUGIN, MARIADB_CLIENT_REMOTEIO_PLUGIN, MARIADB_CLIENT_CONNECTION_PLUGIN or MARIADB_CLIENT_COMPRESSION_PLUGIN.
+`MYSQL_CLIENT_AUTHENTICATION_PLUGIN`, `MARIADB_CLIENT_PVIO_PLUGIN`, `MARIADB_CLIENT_REMOTEIO_PLUGIN`, `MARIADB_CLIENT_CONNECTION_PLUGIN` or `MARIADB_CLIENT_COMPRESSION_PLUGIN`.
 
 ## Return value
 A pointer to the plugin handle, or NULL if an error occurred.
