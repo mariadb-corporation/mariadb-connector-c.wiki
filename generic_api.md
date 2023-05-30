@@ -12,6 +12,8 @@
 * [mysql_close](mysql_close) - Closes a previously opened connection
 * [mysql_commit](mysql_commit) - Commits the current transaction
 * [mysql_data_seek](mysql_data_seek) - seeks to an offset
+* [mysql_debug](mysql_debug) - Enable debug output
+* [mysql_dump_debug_info](mysql_dump_debug_info) - Write debug information into server error log
 * [mysql_eof](mysql_eof) - Determines end of a result set (deprecated)
 * [mysql_errno](mysql_errno) - Returns last error number
 * [mysql_error](mysql_error) - Returns last error string
