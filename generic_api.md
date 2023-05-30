@@ -10,6 +10,7 @@
 * [mysql_autocommit](mysql_autocommit) - Toggles autocommit mode
 * [mysql_change_user](mysql_change_user) - changes user and default database
 * [mysql_character_set_name](mysql_character_set_name) - Returns the character set in use
+* [mysql_client_find_plugin](mysql_client_find_plugin) - Finds a plugin by name
 * [mysql_close](mysql_close) - Closes a previously opened connection
 * [mysql_commit](mysql_commit) - Commits the current transaction
 * [mysql_data_seek](mysql_data_seek) - seeks to an offset
