@@ -32,7 +32,8 @@
 * [mysql_get_character_set_info](mysql_get_character_set_info) - returns character set information
 * [mysql_get_client_info](mysql_get_client_info) - returns client library version as string representation 
 * [mysql_get_client_version](mysql_get_client_version) - returns client version number
-* [mysql_get_host_info](mysql_get_host_info) - Returns host information 
+* [mysql_get_host_info](mysql_get_host_info) - Returns host information
+* [mysql_get_parameters](mysql_get_parameters) - Return packet size information
 * [mysql_get_proto_info](mysql_get_proto_info) - Returns protocol version number
 * [mysql_get_server_info](mysql_get_server_info) - Returns server version as string
 * [mysql_get_server_version](mysql_get_server_version) - returns numeric server version 
