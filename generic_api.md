@@ -16,6 +16,7 @@
 * [mysql_data_seek](mysql_data_seek) - seeks to an offset
 * [mysql_debug](mysql_debug) - Enable debug output
 * [mysql_dump_debug_info](mysql_dump_debug_info) - Write debug information into server error log
+* [mysql_embedded](mysql_embedded) - Determines if C/C is running with embedded server
 * [mysql_eof](mysql_eof) - Determines end of a result set (deprecated)
 * [mysql_errno](mysql_errno) - Returns last error number
 * [mysql_error](mysql_error) - Returns last error string
