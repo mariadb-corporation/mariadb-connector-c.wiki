@@ -5,7 +5,7 @@ mysql_get_charset_by_name - returns character set information for the specified 
 ```C
 #include <mysql.h>
 
-MARIADB_CHARSET_INFO *mysql_get_charset_by_name(uint cs_nr)
+MARIADB_CHARSET_INFO *mariadb_get_charset_by_name(uint cs_nr)
 ```
 
 
@@ -23,5 +23,5 @@ could not be found.
 * A complete list of supported character sets in the client library is listed in the function description for [mysql_set_character_set()](mysql_set_character_set).
 
 ## See also
-* [mysql_get_charset_by_name()](mysql_get_charset_by_name)
+* [mariadb_get_charset_by_name()](mariadb_get_charset_by_name)
 * [mysql_set_character_set()](mysql_set_character_set)
