@@ -30,6 +30,8 @@
 * [mysql_field_tell](mysql_field_tell) -  Returns offset of the field cursor
 * [mysql_free_result](mysql_free_result) - Frees result set 
 * [mysql_get_character_set_info](mysql_get_character_set_info) - returns character set information
+* [mysql_get_charset_by_name](mysql_get_charset_by_name) - returns character set information for specified character set.
+* [mysql_get_charset_by_nr](mysql_get_charset_by_nr) - returns character set information for specified character set number.
 * [mysql_get_client_info](mysql_get_client_info) - returns client library version as string representation 
 * [mysql_get_client_version](mysql_get_client_version) - returns client version number
 * [mysql_get_host_info](mysql_get_host_info) - Returns host information
