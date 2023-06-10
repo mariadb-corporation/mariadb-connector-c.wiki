@@ -71,4 +71,5 @@
 * [mysql_session_track_get_next](mysql_session_track_get_next) - Retrieves the next session status change information
 * [mysql_ssl_set](mysql_ssl_set) - Set TLS/SSL options
 * [mysql_store_result](mysql_store_result) - returns a buffered result set
+* [mysql_thread_safe](mysql_thread_safe) - indicates whether the Connector/C library was compiled as thread safe
 * [mysql_use_result](mysql_use_result) - returns an unbuffered result set
