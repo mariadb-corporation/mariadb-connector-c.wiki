@@ -2,6 +2,7 @@
 - [Data Structures](datastructures)
 - [Types and Definitions](types)
 - [Generic API Reference](generic_api)
+- [Dynamic column API](dyncol_api)
 - [Asynchronous (non blocking) API](async_api)
 - [Prepared Statement API reference](ps_api)
 - [Replication/Binlog API reference](binlog_api)
