@@ -5,7 +5,7 @@ mysql_net_field_length - Reads an incoming data packet from server
 ```C
 #include <mysql.h>
 
-ulong STDCALL mysql_net_read_packet(MYSQL *mysql)
+ulong mysql_net_read_packet(MYSQL *mysql)
 ```
 
 
