@@ -33,5 +33,5 @@ Dynamic columns are supported since MariaDB Server 5.3, however with MariaDB Con
 * [mariadb_dyncol_update_many_num](mariadb_dyncol_update_many_num) - Updates a dynamic column with numeric keys
 * [mariadb_dyncol_value_init](mariadb_dyncol_value_init) - Initializes a dynamic column value
 * [mariadb_dyncol_val_double](mariadb_dyncol_val_str) - Convert content of a dynamic column to double
-* [mariadb_dyncol_val_long](mariadb_dyncol_val_str) - Convert content of a dynamic column to long
+* [mariadb_dyncol_val_long](mariadb_dyncol_val_str) - Convert content of a dynamic column to longlong
 * [mariadb_dyncol_val_str](mariadb_dyncol_val_str) - Convert content of a dynamic column to string
