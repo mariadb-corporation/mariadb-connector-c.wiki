@@ -12,7 +12,7 @@ double mariadb_dyncol_val_long(longlong *ll, DYNAMIC_COLUMN_VALUE *value)
 Converts the value of a dynamic column to longlong.
 
 ## Parameter
-* `dbl` - A pointer to a longlong variable
+* `ll` - A pointer to a longlong variable
 * `value` - A pointer to a `DNYAMIC_COLUMN_VALUE` structure.
 
 ## Return value
