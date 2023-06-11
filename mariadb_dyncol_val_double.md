@@ -5,7 +5,8 @@ mariadb_dyncol_val_double - Convert dynamic column value to double
 ```C
 #include <mariadb_dyncol.h>
 
-double mariadb_dyncol_val_double(double *dbl, DYNAMIC_COLUMN_VALUE *value)
+enum enum_dyncol_func_result
+mariadb_dyncol_val_double(double *dbl, DYNAMIC_COLUMN_VALUE *value)
 ```
 
 ## Description
