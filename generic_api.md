@@ -71,7 +71,7 @@
 * [mysql_server_init](mysql_server_init) - Initializes library
 * [mysql_session_track_get_first](mysql_session_track_get_first) - Retrieves first session status change information 
 * [mysql_session_track_get_next](mysql_session_track_get_next) - Retrieves the next session status change information
-* [mysql_set_local_infile_handler_default](mysql_set_local_infile_handler_default) - Sets local infile callback functions to default
+* [mysql_set_local_infile_default](mysql_set_local_infile_default) - Sets local infile callback functions to default
 * [mysql_ssl_set](mysql_ssl_set) - Set TLS/SSL options
 * [mysql_store_result](mysql_store_result) - returns a buffered result set
 * [mysql_thread_safe](mysql_thread_safe) - indicates whether the Connector/C library was compiled as thread safe
