@@ -1,5 +1,5 @@
 ## Name
-mariadb_dyncol_val_double - Convert dynamic column value to longlong.
+mariadb_dyncol_val_long - Convert dynamic column value to longlong.
 
 ## Synopsis
 ```C
@@ -20,4 +20,4 @@ The function returns `ER_DYNCOL_OK` on success, `ER_DYNCOL_FORMAT` if the value 
 
 ## See also
 * [mariadb_dyncol_val_str()](mariadb_dyncol_val_str)
-* [mariadb_dyncol_val_long()](mariadb_dyncol_val_long)
+* [mariadb_dyncol_val_double()](mariadb_dyncol_val_double)
