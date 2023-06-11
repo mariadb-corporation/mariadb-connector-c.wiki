@@ -16,7 +16,10 @@ Returns the length of a length encoded field and increments the pointer to the b
 * `packet` - a pointer to a length encoded field buffer.
 
 ## Notes
-This function is part of the internal API and can be used to retrieve data if a callback function was provided for fetching results from prepared statements.
+This function is part of the low level protocol API and can be used to retrieve data if a callback function was provided for fetching results from prepared statements.
 
 ## Return value
 Returns the length of the field.
+
+## See also
+[mysql_net_read_packet](mysql_net_read_packet)
