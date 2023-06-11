@@ -1,5 +1,5 @@
 ## Name
-mysql_set_local_infile_handler_default - Sets local infile callback functions to default
+mysql_set_local_infile_default - Sets local infile callback functions to default
 
 ## Synopsis
 ```C
