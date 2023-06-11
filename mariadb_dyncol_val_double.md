@@ -14,7 +14,7 @@ Converts the value of a dynamic column to double.
 
 ## Parameter
 * `dbl` - A pointer to a double variable
-* `value` - A pointer to a `DNYAMIC_COLUMN_VALUE` structure.
+* `value` - A pointer to a `DYNAMIC_COLUMN_VALUE` structure.
 
 ## Return value
 The function returns `ER_DYNCOL_OK` on success, `ER_DYNCOL_FORMAT` if the value cannot be converted to a double, or `ER_DYNCOL_TRUNCATED` if a truncation occurred.
