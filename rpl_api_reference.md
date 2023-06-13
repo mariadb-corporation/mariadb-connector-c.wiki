@@ -9,3 +9,4 @@
 * [mariadb_rpl_optionsv](mariadb_rpl_optionsv) - Sets replication options
 * [mariadb_rpl_error](mariadb_rpl_error) - Returns last error message
 * [mariadb_rpl_errno](mariadb_rpl_errno) - Returns last error number
+* [mariadb_rpl_extract_rows](mariadb_rpl_extract_rows) - Extract raw row event data
