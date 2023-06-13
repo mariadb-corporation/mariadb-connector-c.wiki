@@ -13,16 +13,15 @@ mariadb_rpl_extract_rows(MARIADB_RPL *rpl,
 ```
 
 ## Description
-Extracts row data from a row event.
+Extracts a list of rows from a row event.
 
 ### Parameter
-* `rpl` is a handle, which was previously allocated by [mariadb_rpl_init()](mariadb_rpl_init).
-
-### Notes
-* Client error codes are listed in `errmsg.h` header file, server error codes are listed in `mysqld_error.h` header file of the server source distribution.
+* `rpl` - a handle, which was previously allocated by [mariadb_rpl_init()](mariadb_rpl_init).
+* `tm_event` - the last table_map event
+* `row_event` - the row_event, which contains row data
 
 ### History
 This function was added in MariaDB Connector/C version 3.3.5
 
 ## See also
-* [mariadb_rpl_errno()](mariadb_rpl_errno)
+* [mariadb_rpl_fetch()](mariadb_rpl_fetch)
