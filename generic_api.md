@@ -42,6 +42,8 @@
 * [mysql_get_server_version](mysql_get_server_version) - returns numeric server version 
 * [mysql_get_socket](mysql_get_ssl_cipher) - returns the socket descriptor for current connection
 * [mysql_get_ssl_cipher](mysql_get_ssl_cipher) - returns the cipher suite in use
+* [mysql_get_timeout_value](mysql_get_timeout_value) - returns the timeout value for asynchronous operations in seconds
+* [mysql_get_timeout_value_ms](mysql_get_timeout_value_ms) - returns the timeout value for asynchronous operations in milliseconds
 * [mysql_hex_string](mysql_hex_string) - create a hexadecimal string
 * [mysql_info](mysql_info) - provides information about the last executed statement
 * [mysql_init](mysql_init) - Prepares and initializes a ```MYSQL``` structure
