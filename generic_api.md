@@ -62,7 +62,7 @@
 * [mysql_optionsv](mysql_optionsv) - Used to set extra connect options and affect behavior of a connection
 * [mysql_ping](mysql_ping) - checks if the connection between client and server is working
 * [mysql_query](mysql_query) - executes a null terminated statement string
-* [mysql_read_query_result](mysql_read_query_result) - 
+* [mysql_read_query_result](mysql_read_query_result) - Waits for a server result or response package
 * [mysql_real_connect](mysql_real_connect) - establishes a connection to a MariaDB database server
 * [mysql_real_escape_string](mysql_real_escape_string) - escape string by taking into account character set of connection
 * [mysql_real_query](mysql_real_query) - execute a statement (binary safe)
