@@ -30,7 +30,7 @@ No rule without exception: For example, the mysql_optionsv function only exists 
 #### Unsupported functions in MySQL Connector/C
 * `mariadb_connection` 
 * `mysql_optionsv`
-* `mysql_get_info`
+* `mysql_get_infov`
 * `mariadb_reconnect`
 * `mariadb_cancel`
 * `mariadb_stmt_execute_direct`
