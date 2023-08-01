@@ -73,7 +73,7 @@ Specify the location of client plugins.
 Specify stack size for non blocking operations.
 The argument for MYSQL_OPT_NONBLOCK is the size of the stack used to save the state of a non-blocking operation while it is waiting for I/O and the application is doing other processing. Normally, applications will not have to change this, and it can be passed as zero to use the default value.
 * `MYSQL_OPT_NET_BUFFER_LENGTH`\
-Network buffer size.
+Initial network buffer size in bytes.
 * `MYSQL_OPT_MAX_ALLOWED_PACKET`\
 Maximum allowed packet length. The default value is 1GiB on the client side. If the limit is exceeded by a packet sent by the server, an error is generated. 
 * `MARIADB_OPT_CONNECTION_HANDLER`\
