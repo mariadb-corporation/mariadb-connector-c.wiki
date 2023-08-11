@@ -18,6 +18,7 @@ int mariadb_rpl_get_optionsv(MARIADB_RPL *rpl, enum mariadb_rpl_option option, .
 | MARIADB_RPL_START | unsigned long * | Start position
 | MARIADB_RPL_SERVER_ID | uint32_t * | Server id
 | MARIADB_RPL_FLAGS | uint32_t * | Flags
+| MARIADB_RPL_SEMI_SYNC | uint32_t * | Semi sync replication, 1= ON, 0= OFF. (This option was added in version 3.3.6).
 
 ## Return value
 Returns zero on success, non zero on error.
