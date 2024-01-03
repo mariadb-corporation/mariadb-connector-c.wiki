@@ -54,7 +54,7 @@ It has the following members:
 |`unsigned int`|`length`|The length (width) of the column definition
 |`unsigned int`|`max_length`|The maximum length  of the column value
 |`unsigned int`|`flags`|Flags
-|`unsigned int`|`decinals`|Number of decimals
+|`unsigned int`|`decimals`|Number of decimals
 |`enum enum_field_types`|`type`|Field type
 
 ## <a name="struct_mysql_bind"></a> MYSQL_BIND
