@@ -73,7 +73,6 @@ The `MYSQL_BIND` structure is used to provide parameters for prepared statements
 |`my_bool`|`error_value`|Used if error pointer is NULL
 |`my_bool`|`is_null_value`|Used if is_null pointer is NULL
 |`my_bool`|`is_unsigned`|Set if integer type is unsigned
-|`my_bool`|`is_null_value`|Used if value is NULL
 
 
 ## <a name="struct_mysql_time"></a> MYSQL_TIME
