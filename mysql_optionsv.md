@@ -123,10 +123,13 @@ Note: Specifying a callback function overwrites the internal session tracking fu
 
 An example can be found in unittest/libmariadb/connection.c (test_status_callback)
 
-* `MARIADB_OPT_SKIP_READ_RESPONSE` \
-Don't read response packets in binary protocol. Added in version 3.1.13
+Addid in version 3.3.2
 
-This options was added in version 3.3.2
+* `MARIADB_OPT_SKIP_READ_RESPONSE` \
+Don't read response packets in binary protocol.
+
+Added in version 3.1.13
+
 ### Replication/Binlog API options
 * `MARIADB_OPT_RPL_REGISTER_REPLICA`\
 Specifies host name and port for Binlog/API. When this option was set, rpl_open() will register replica with server_id, host and  port to the connected server. This information can be retrieved by `SHOW SLAVE STATUS` command. This option was added in version 3.3.1
