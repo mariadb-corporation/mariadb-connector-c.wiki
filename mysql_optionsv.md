@@ -28,7 +28,8 @@ The following table shows which variable type to use for each option.
 | void * | `MARIADB_OPT_PROXY_HEADER`
 
 * `MYSQL_OPT_SSL_ENFORCE`\
-Enable or disable TLS. This option can be used to enable TLS without having to provide TLS certificates, keys or CAs.
+Enable or disable TLS. This option can be used to enable TLS without having to provide TLS certificates, keys or CAs.\
+**Note**: currenty this does not enforce TLS like the option name would suggest. If the server does not support TLS, the protocol will fall back to unencrypted communication. To enforce the use of TLS, use `MYSQL_OPT_SSL_VERIFY_SERVER_CERT` instead.
 * `MYSQL_INIT_COMMAND`\
 Command(s) which will be executed when connecting and reconnecting to the server.
 * `MYSQL_OPT_COMPRESS`\
