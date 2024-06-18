@@ -27,6 +27,8 @@ The following table shows which variable type to use for each option.
 | - | `MYSQL_OPT_CONNECT_ATTR_RESET`
 | void * | `MARIADB_OPT_PROXY_HEADER`
 
+* `MYSQL_OPT_SSL_ENFORCE`\
+Enable or disable TLS. This option can be used to enable TLS without having to provide TLS certificates, keys or CAs.
 * `MYSQL_INIT_COMMAND`\
 Command(s) which will be executed when connecting and reconnecting to the server.
 * `MYSQL_OPT_COMPRESS`\
