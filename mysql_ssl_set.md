@@ -15,9 +15,17 @@ my_bool mysql_ssl_set(MYSQL *mysql,
 
 
 ## Description
+
 Used for establishing a secure TLS connection. It must be called before attempting to use [mysql_real_connect()](mysql_real_connect). TLS support must be enabled in the client library in order for the function to have any effect.
 
-NULL can be used for an unused parameter. Always returns zero.
+`NULL` can be used for an unused parameter. Always returns zero.
+
+To enable TLS without specifying certificates, set all certificate value to `NULL`:
+```C
+mysql_ssl_set(mysql, NULL, NULL, NULL, NULL, NULL)
+```
+
+This is the same as [`mysql_optionsv(mysql, MYSQL_OPT_SSL_ENFORCE, &yes)`](mysql_optionsv).
 
 ### Parameter
 * `mysql` - a mysql handle, which was previously allocated by [mysql_init()](mysql_init).
