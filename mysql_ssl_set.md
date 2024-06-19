@@ -20,7 +20,7 @@ Used for establishing a secure TLS connection. It must be called before attempti
 
 `NULL` can be used for an unused parameter. Always returns zero.
 
-To enable TLS without specifying certificates, set all certificate value to `NULL`:
+To enable TLS without specifying certificates, set all values to `NULL`:
 ```C
 mysql_ssl_set(mysql, NULL, NULL, NULL, NULL, NULL)
 ```
