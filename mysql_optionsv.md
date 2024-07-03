@@ -154,7 +154,7 @@ Specify a file with a certificate revocation list.
 Specify a directory with contains files with certificate revocation lists.
 * `MARIADB_OPT_SSL_FP`\
 Specify the SHA1 fingerprint of a server certificate for validation during the TLS handshake.
-* `MARIADB_OPT_SSL_FP`\
+* `MARIADB_OPT_SSL_FP_LIST`\
 Specify a file which contains one or more SHA1 fingerprints of server certificates for validation during the TLS handshake.
 * `MARIADB_OPT_SSL_PASPHRASE`\
 Specify a passphrase for a passphrase protected client key.
