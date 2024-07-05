@@ -38,6 +38,9 @@ or
 
     certtool --fingerprint --hash=sha384 --infile=/path/server-cert.pem
     c138fd6b9ba9995ae1ef080034a60846faa59705fd62eb91c7bab673bfc6d5c20d6ad722998d8adec39c5ec65d96f663
+
+<h4>Notes:</h4>
+For security reasons MD5 and SHA1 fingerprints aren't supported anymore.
     
 <h2>Obtaining peer certificate information</h2>
 
