@@ -9,25 +9,20 @@ Since version 3.4 peer certificate verification is enabled by default. It can be
     mysql_options(mariadb, MYSQL_OPT_SSL_VERIFY_SERVER_CERT, &verify);
 
 <h3>Self signed certificates</h3>
+
 If the client obtained a self signed peer certificate from MariaDB server the verification will fail, with the following exceptions:
 
 * If the connection between client and server is considered to be secure:, e.g.
-  * If the authentication plugin version is > 1.0, the authentication plugin supports hashing, a password is specified and:
-    * a unix_socket is used for client server communication
-    * hostname is localhost and operating system is Windows
-    * hostname is one of the following  ip addresses: 127.0.0.1 (IPv4) or ::1 (IPv6)
-  * If a specified fingerprint matches the fingerprint of the peer certificate (see below)
+  * a unix_socket is used for client server communication
+  * or operating system is Windows and hostname is localhost, 127.0.0.1 or ::1
+* a specified fingerprint matches the fingerprint of the peer certificate (see below)
+* a client can verify the certificate using account password, it's possible if
+  * caccount has a password
+  * authentication plugin is "secure without TLS", that is, one of mysql_native_password, ed25519, parsec.
 
 <h3>Fingerprint verification of the peer certificate</h3>
 
-A fingerprint is a cryptographic hash (SHA-256, SHA-384 or SHA-512) of the peer certificate's binary data.
-
-Verifying a peer certificate is considered to be secure, if
-
-* the fingerprint was obtained from a trusted source
-* the fingerprint is securely stored and protected from unauthorized access
-* a strong collision free hash algorithm (SHA-256 or greater) is used.
-* additional validity check (expiration) will be performed.
+A fingerprint is a cryptographic hash (SHA-256, SHA-384 or SHA-512) of the peer certificate's binary data. Even if the fingerprint matches, an expired certificate will not be accepted.
 
 To get the finger print of the server certificate, you can use openssl or certtool (gnutls) command line clients on the server host:
 
@@ -40,7 +35,7 @@ or
     c138fd6b9ba9995ae1ef080034a60846faa59705fd62eb91c7bab673bfc6d5c20d6ad722998d8adec39c5ec65d96f663
 
 <h4>Notes:</h4>
-For security reasons MD5 and SHA1 fingerprints aren't supported anymore.
+For security reasons support for MD5 and SHA1 has been removed.
     
 <h2>Obtaining peer certificate information</h2>
 
