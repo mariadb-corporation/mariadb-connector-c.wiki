@@ -12,7 +12,7 @@ Since version 3.4 peer certificate verification is enabled by default. It can be
 If the client obtained a self signed peer certificate from MariaDB server the verification will fail, with the following exceptions:
 
 * If the connection between client and server is considered to be secure:, e.g.
-  * If the authentication plugin version is > 1.0, the authentication plugin supports hashing, password is used and:
+  * If the authentication plugin version is > 1.0, the authentication plugin supports hashing, a password is specified and:
     * a unix_socket is used for client server communication
     * hostname is localhost and operating system is Windows
     * hostname is one of the following  ip addresses: 127.0.0.1 (IPv4) or ::1 (IPv6)
