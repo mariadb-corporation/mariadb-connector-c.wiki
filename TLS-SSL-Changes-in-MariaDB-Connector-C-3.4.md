@@ -17,7 +17,7 @@ If the client obtained a self signed peer certificate from MariaDB server the ve
   * or operating system is Windows and hostname is localhost, 127.0.0.1 or ::1
 * a specified fingerprint matches the fingerprint of the peer certificate (see below)
 * a client can verify the certificate using account password, it's possible if
-  * caccount has a password
+  * account has a password
   * authentication plugin is "secure without TLS", that is, one of mysql_native_password, ed25519, parsec.
 
 <h3>Fingerprint verification of the peer certificate</h3>
