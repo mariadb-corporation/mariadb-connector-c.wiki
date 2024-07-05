@@ -16,7 +16,7 @@ If the client obtained a self signed peer certificate from MariaDB server the ve
     * a unix_socket is used for client server communication
     * hostname is localhost and operating system is Windows
     * hostname is one of the following  ip addresses: 127.0.0.1 (IPv4) or ::1 (IPv6)
-  * If a fingerprint of the peer certificate was provided (see below)
+  * If a specified fingerprint matches the fingerprint of the peer certificate (see below)
 
 <h3>Fingerprint verification of the peer certificate</h3>
 
