@@ -14,7 +14,7 @@ If the client obtained a self signed peer certificate from MariaDB server the ve
 
 * If the connection between client and server is considered to be secure:, e.g.
   * a unix_socket is used for client server communication
-  * or operating system is Windows and hostname is localhost, 127.0.0.1 or ::1
+  * hostname is localhost (Windows operating system), 127.0.0.1 or ::1
 * a specified fingerprint matches the fingerprint of the peer certificate (see below)
 * a client can verify the certificate using account password, it's possible if
   * account has a password
