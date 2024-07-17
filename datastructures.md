@@ -89,3 +89,17 @@ The `MYSQL_TIME` structure is used for date and time values in prepared statemen
 |`unsigned long`|`second_part`|Fractional seconds (max. 6 digits)
 |`my_bool`|`neg`|Negative value
 |`enum enum_mysql_timestamp_type`|`time_type`|Time type
+
+## <a name="struct_mariadb_x509_info"></a> MARIADB_X509_INFO
+The `MARIADB_X509_INFO` structure contains information about the peer certificate. This information is only available for TLS/SSL connections.
+
+| Type | Member | Description |
+|----|----|----|
+|`int`|`version`| Peer certificate version
+|`char *`|`issuer`| Issuer of peer certificate
+|`char *`|`subject`| Subject of peer certificate
+|`char *`|`fingerprint`| Fingerprint (SHA256, 384 or 512)
+|`struct tm`|`notBefore`| Start date of peer certificate
+|`struct tm`|`notAfter`| Expiration date of peer certificate
+
+MARIADB_X509_INFO was added in MariaDB Connector/C 3.4.1
