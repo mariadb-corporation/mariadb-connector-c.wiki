@@ -23,6 +23,7 @@ Retrieves generic or connection specific information.  ```arg``` (and further ar
 | ```const char **``` | ```MARIADB_CLIENT_ERRORS```|
 | ```const *MY_CHARSET_INFO```| ```MARIADB_CHARSET_NAME```, `MARIADB_CONNECTION_CHARSET_INFO` |
 |```my_socket```| `MARIADB_CONNECTION_SOCKET`|
+|```MARIADB_X509_INFO *```| `MARIADB_TLS_PEER_CERT_INFO`|
 
 ### Value types
 
@@ -41,11 +42,9 @@ The client version in numeric format.
 Retrieves value of maximum allowed packet size.
 * ```MARIADB_NET_BUFFER_LENGTH```\
 Retrieves the length of net buffer.
-* ```MARIADB_SSL_LIBRARY```\
-The TLS library MariaDB Connector/C is compiled against.
 
 
-#### Connection related information
+#### Connection and TLS related information
 For these information types parameter mysql must be represent a valid connection handle which was allocated by [mysql_init()](mysql_init).
 
 * ```MARIADB_CONNECTION_ASYNC_TIMEOUT```\
@@ -100,6 +99,8 @@ Retrieves the TLS protocol version used in numeric format.
 Retrieves the file name of the unix socket
 * ```MARIADB_CONNECTION_USER```\
 Retrieves connection's user name.
+* ``` MARIADB_TLS_PEER_CERT_INFO```
+Retrieves peer certificate information for TLS connections. The returned pointer to a MARIADB_X509_INFO structure becomes invalid after the connection has been closed. (Added in version 3.4.0)
 
 ## Returns
 
