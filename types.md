@@ -171,6 +171,8 @@ The server_status can be obtained by the
 | MARIADB_TLS_VERIFY_REVOKED (0x10) | The peer certificate was revoked
 | MARIADB_TLS_VERIFY_UNKNOWN (0x20) | An unknown error occurred
 
+TLS verification flags were added in version 3.4.1
+
 #### Macros
 
 
