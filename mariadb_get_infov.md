@@ -102,7 +102,7 @@ Retrieves connection's user name.
 * ``` MARIADB_TLS_PEER_CERT_INFO```
 Retrieves peer certificate information for TLS connections. The returned pointer to a MARIADB_X509_INFO structure becomes invalid after the connection has been closed. (Added in version 3.4.0)
 * ```MARIADB_TLS_VERIFY_STATUS```
-Retrieves the status of a previous peer certificate verification. The status is represented as a combination of verification flags.
+Retrieves the status of a previous peer certificate verification. The status is represented as a combination of [TLS verification flags](types#tls-verification-flags).
 
 
 
