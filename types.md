@@ -159,6 +159,17 @@ The server_status can be obtained by the
 | SERVER_STATUS_IN_TRANS_READONLY    | 1\<\<13 | current transaction is a read-only transaction                                                    |
 | SERVER_SESSION_STATE_CHANGED        | 1\<\<14 | session state change. see Session change type for more information                                |
 
+#### TLS Verification flags
+
+| Flag | Description |
+|-|-|
+| MARIADB_TLS_VERIFY_OK (0x00) | No errors occured
+| MARIADB_TLS_VERIFY_TRUST (0x01) | The peer certificate is not trusted (self signed)
+| MARIADB_TLS_VERIFY_HOST (0x02) | The host name verification failed
+| MARIADB_TLS_VERIFY_PERIOD (0x04) | The peer certificate is not yet valid or expired
+| MARIADB_TLS_VERIFY_FINGERPRINT (0x08) | The fingerprint verification failed
+| MARIADB_TLS_VERIFY_REVOKED (0x10) | The peer certificate was revoked
+| MARIADB_TLS_VERIFY_UNKNOWN (0x20) | An unknown error occurred
 
 #### Macros
 
