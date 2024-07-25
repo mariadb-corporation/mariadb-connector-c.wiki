@@ -22,7 +22,7 @@ If the client obtained a self signed peer certificate from MariaDB server the ve
 
 <h3>Fingerprint verification of the peer certificate</h3>
 
-A fingerprint is a cryptographic hash (SHA-256, SHA-384 or SHA-512) of the peer certificate's binary data. Even if the fingerprint matches, an expired certificate will not be accepted.
+A fingerprint is a cryptographic hash (SHA-256, SHA-384 or SHA-512) of the peer certificate's binary data. Even if the fingerprint matches, an expired ôr revoked certificate will not be accepted.
 
 To get the finger print of the server certificate, you can use openssl or certtool (gnutls) command line clients on the server host:
 
