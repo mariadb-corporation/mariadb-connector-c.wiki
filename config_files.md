@@ -66,12 +66,13 @@ In addition to the specified group MariaDB Connector/C will process options from
 | port |  numeric | Port number of server
 | protocol |  numeric | Protocol
 | reconnect |  boolean(0/1) | Force automatic reconnect
+| restricted-auth| string| Restricted authentication plugins
 | report-data-truncation |  boolean(0/1) | Report data truncation in binary protocol
 | return-found-rows |  none | Return found rows
 | secure-auth |  boolean(0/1) | Use secure authentication
 | server-public-key |  string | Not in use
 | shared-memory-base-name |  string | shared memory base name (Windows only) 
-| socket |  string | Unix socket
+| socket, unix_socket |  string | Unix socket
 | ssl-capath |  string | Directory which contains trusted SSL Certificate Authority certificate files
 | ssl-ca |  string | Trusted SSL Certificate Authority file
 | ssl-cert |  string | X509 client certificate
