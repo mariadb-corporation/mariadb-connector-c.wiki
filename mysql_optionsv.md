@@ -58,14 +58,17 @@ Specifies the timeout in seconds for reading packets from the server.
 * `MYSQL_OPT_WRITE_TIMEOUT`\
 Specifies the timeout in seconds for sending packets to the server.
 * `MYSQL_READ_DEFAULT_FILE`\
- Read options from named configuration file. To read from default `my.cnf` configuration files, an empty string should be passed (The configuration files will not be read by default).
- **Note:**
-If `MYSQL_READ_DEFAULT_FILE` is specified the following sections will be always processed:
-    * [client]
-    * [client-server]
-    * [client-mariadb]
-* `MYSQL_READ_DEFAULT_GROUP`\
-Read options from the named group from [default configuration file](config_files) or the file specified with MYSQL_READ_DEFAULT_FILE.
+Read options from the specified configuration file. If an empty string is passed, the [default configuration files](config_files) (such as /etc/my.cnf, /etc/mysql/my.cnf) will be read. By default, configuration files are not processed unless this option is specified.
+
+**Note:**
+If MYSQL_READ_DEFAULT_FILE is specified, the following sections will always be processed if they exist within the file:
+
+* [client]
+* [client-server]
+* [client-mariadb]
+
+* `MYSQL_READ_DEFAULT_GROUP`
+Read options from the specified group within the default configuration file or the file specified by MYSQL_READ_DEFAULT_FILE. Passing an empty string will result in all sections being processed. If no specific file is provided via MYSQL_READ_DEFAULT_FILE, all available [default configuration files](config_files) will be considered.
 * `MYSQL_REPORT_DATA_TRUNCATION`\
 Enable or disable reporting data truncation errors for prepared statements.
 * `MYSQL_OPT_BIND`\
@@ -199,4 +202,5 @@ Clears the current list of connection attributes.
 ## See Also
 *[mysql_init()](mysql_init)
 *[mysql_real_connect()](mysql_real_connect)
+
 
