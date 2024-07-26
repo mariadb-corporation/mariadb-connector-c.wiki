@@ -64,7 +64,7 @@ Read options from the specified configuration file. If an empty string is passed
 Read options from the specified group within the default configuration file or the file specified by MYSQL_READ_DEFAULT_FILE. Passing an empty string will result in all sections being processed. If no specific file is provided via MYSQL_READ_DEFAULT_FILE, all available [default configuration files](config_files) will be considered.
 
    **Note:**
-   In addition to a specified group the following groups will by always processed:
+   In addition to a specified group the following groups will be always processed:
    * [client]
    * [client-server]
    * [client-mariadb]
