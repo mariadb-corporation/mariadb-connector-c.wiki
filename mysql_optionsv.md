@@ -59,13 +59,11 @@ Specifies the timeout in seconds for reading packets from the server.
 Specifies the timeout in seconds for sending packets to the server.
 * `MYSQL_READ_DEFAULT_FILE`\
 Read options from the specified configuration file. If an empty string is passed, the [default configuration files](config_files) (such as /etc/my.cnf, /etc/mysql/my.cnf) will be read. By default, configuration files are not processed unless this option is specified.
-
 **Note:**
 If MYSQL_READ_DEFAULT_FILE is specified, the following sections will always be processed if they exist within the file:
-
-* [client]
-* [client-server]
-* [client-mariadb]
+   * [client]
+   * [client-server]
+   * [client-mariadb]
 
 * `MYSQL_READ_DEFAULT_GROUP`
 Read options from the specified group within the default configuration file or the file specified by MYSQL_READ_DEFAULT_FILE. Passing an empty string will result in all sections being processed. If no specific file is provided via MYSQL_READ_DEFAULT_FILE, all available [default configuration files](config_files) will be considered.
