@@ -58,9 +58,9 @@ Specifies the timeout in seconds for reading packets from the server.
 * `MYSQL_OPT_WRITE_TIMEOUT`\
 Specifies the timeout in seconds for sending packets to the server.
 * `MYSQL_READ_DEFAULT_FILE`\
- Read options from named configuration file. To read from default `my.cnf` configuration file, a NULL pointer has to be passed with option MYSQL_READ_DEFAULT_GROUP.
-**Note:**
-MariaDB Connector/C will not read the configuration by default. If `MYSQL_READ_DEFAULT_FILE` is specified the following sections will be always processed:
+ Read options from named configuration file. To read from default `my.cnf` configuration files, an empty string should be passed (The configuration files will not be read by default).
+ **Note:**
+If `MYSQL_READ_DEFAULT_FILE` is specified the following sections will be always processed:
     * [client]
     * [client-server]
     * [client-mariadb]
