@@ -156,9 +156,9 @@ Specify a file with a certificate revocation list.
 * `MYSQL_OPT_SSL_CRLPATH`\
 Specify a directory with contains files with certificate revocation lists.
 * `MARIADB_OPT_SSL_FP`\
-Specify the SHA1 fingerprint of a server certificate for validation during the TLS handshake.
+Specify the fingerprint hash of a server certificate for validation during the TLS handshake. For versions prior to 3.4.0 the hash is a SHA1 hash, for versions 3.4.0 and newer SHA256,SHA384 or SHA512.
 * `MARIADB_OPT_SSL_FP_LIST`\
-Specify a file which contains one or more SHA1 fingerprints of server certificates for validation during the TLS handshake.
+Specify a file which contains one or more fingerprint hashes of server certificates for validation during the TLS handshake. For versions prior to 3.4.0 the hash is a SHA1 hash, for versions 3.4.0 and newer SHA256,SHA384 or SHA512.
 * `MARIADB_OPT_SSL_PASPHRASE`\
 Specify a passphrase for a passphrase protected client key.
 * `MYSQL_OPT_SSL_VERIFY_SERVER_CERT`\
