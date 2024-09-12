@@ -87,7 +87,7 @@ Specify the name of a connection handler plugin.
 * `MARIADB_OPT_USERDATA`\
 Bundle user data to the current connection, e.g. for use in connection handler plugins. This option requires 4 parameters: connection, option, key and value:
 ```C
-mysql_optionsv(mysql, MARIADB_OPT_USERDATA, (void *)"ssh_user", (void *)ssh_user);
+mysql_optionsv(mysql, MARIADB_OPT_USERDATA, (void *)"my_key", (void *)value);
 ```
 * `MARIADB_OPT_CONNECTION_READ_ONLY`\
 This option is used by connection handler plugins and indicates that the current connection will be used for read operations only.
