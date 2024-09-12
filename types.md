@@ -163,7 +163,7 @@ The server_status can be obtained by the
 
 | Flag | Description |
 |-|-|
-| MARIADB_TLS_VERIFY_OK (0x00) | No errors occured
+| MARIADB_TLS_VERIFY_OK (0x00) | No errors occurred
 | MARIADB_TLS_VERIFY_TRUST (0x01) | The peer certificate is not trusted (self signed)
 | MARIADB_TLS_VERIFY_HOST (0x02) | The host name verification failed
 | MARIADB_TLS_VERIFY_PERIOD (0x04) | The peer certificate is not yet valid or expired
