@@ -1,6 +1,6 @@
 - [Building and Installing](install)
 - [Data Structures](datastructures)
-- [Environment variables](Environment variables)
+- [Environment variables](Environment-variables)
 - [Types and Definitions](types)
 - [Generic API Reference](generic_api)
 - [Dynamic column API](dyncol_api)
