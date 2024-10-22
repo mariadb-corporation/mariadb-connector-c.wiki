@@ -59,6 +59,7 @@ MariaDB Connector/C supports the following plugins:
 |AUTH_GSSAPI_CLIENT|Authentication|dynamic|Kerberos/GSSAPI authentication plugin|
 |SHA256_PASSWORD|Authentication|dynamic|SHA256 password authentication plugin|
 |CACHING_SHA2_PASSWORD|Authentication|dynamic|SHA256 password authentication with server side caching|
+|PARSEC|Authentication|dynamic|Parsec authentication (added in version 3.4.1)|
 |CLIENT_ED25519|Authentication|dynamic|ED25519 user authentication
 |ZLLIB|Compression|static|ZLIB compression (added in version 3.3.0)
 |ZSTD|Compression|static|ZStandard compression (added in version 3.3.0)
