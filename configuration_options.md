@@ -25,7 +25,12 @@ If you want to use a different generator, e.g. for nmake on Windows, you need to
 | Option | Default | Description |
 |-|-|-
 |WITH_OPENSSL|ON| Possible values are ON or OFF. Not supported anymore since Connector/C 3.0|
-|WITH_SSL|SCHANNEL (windows), otherwise OPENSSL|Specifies type of TLS/SSL library. E.g. GNUTLS, OPENSSL or SCHANNEL (Windows only). OFF disables TLS/SSL functionality|
+|WITH_SSL|SCHANNEL (windows), otherwise OPENSSL|Specifies type of TLS/SSL library. E.g. GNUTLS, OPENSSL or SCHANNEL (Windows only). OFF disables TLS/SSL functionality in MariaDB Connector/C < 3.4.
+
+### Non-blocking client library options
+| Option | Default | Description |
+|-|-|-
+|WITH_BOOST_CONTEXT|OFF| Use `boost::context` instead of `ucontext` for the non-blocking client API. Can be used to build the non-blocking API on platforms that do not have `ucontext`. Note that on x86_64 (aka amd64), i386, and aarch64 (aka arm64), a native implementation is always used over `ucontext` or `boost::context`. (Added in 3.3.12)|
 
 ### Client plugins
 Client plugins can be configured as dynamic plugins (DYNAMIC) or built-in plugins (STATIC) by specifying the plugin name followed by suffix `_PLUGIN_TYPE` as key, and `DYNAMIC` or `STATIC` as value.
