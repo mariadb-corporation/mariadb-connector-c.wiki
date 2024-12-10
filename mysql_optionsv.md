@@ -19,7 +19,7 @@ The following table shows which variable type to use for each option.
 
 | Variable Type |  Values |
 |-|-|
-| `my_bool` | `MYSQL_OPT_RECONNECT`, `MYSQL_SECURE_AUTH`, `MYSQL_REPORT_DATA_TRUNCATION`, `MYSQL_OPT_SSL_ENFORCE`, `MYSQL_OPT_SSL_VERIFY_SERVER_CERT`, `MARIADB_OPT_SKIP_READ_RESPONSE`
+| `my_bool`, `unsigned char` | `MYSQL_OPT_RECONNECT`, `MYSQL_SECURE_AUTH`, `MYSQL_REPORT_DATA_TRUNCATION`, `MYSQL_OPT_SSL_ENFORCE`, `MYSQL_OPT_SSL_VERIFY_SERVER_CERT`, `MARIADB_OPT_SKIP_READ_RESPONSE`, `MYSQL_OPT_ZSTD_COMPRESSION_LEVEL`
 | `unsigned int`| `MYSQL_OPT_PORT`, `MYSQL_OPT_LOCAL_INFILE`, `MYSQL_OPT_CONNECT_TIMEOUT`, `MYSQL_OPT_PROTOCOL`, `MYSQL_OPT_READ_TIMEOUT`, `MYSQL_OPT_WRITE_TIMEOUT`
 | `unsigned long` | `MYSQL_OPT_NET_BUFFER_LENGTH`, `MYSQL_OPT_MAX_ALLOWED_PACKET` |
 | `const char *` | `MYSQL_INIT_COMMAND`, `MARIADB_OPT_UNIXSOCKET`, `MARIADB_OPT_PASSWORD` , `MARIADB_OPT_USER`, `MARIADB_OPT_HOST`, `MARIADB_OPT_SCHEMA`, `MYSQL_OPT_SSL_KEY`, `MYSQL_OPT_SSL_CERT`, `MYSQL_OPT_SSL_CA`, `MYSQL_OPT_SSL_CAPATH`, `MYSQL_SET_CHARSET_NAME`, `MYSQL_SET_CHARSET_DIR`, `MYSQL_OPT_SSL_CIPHER`, `MYSQL_SHARED_MEMORY_BASE_NAME`, `MYSQL_PLUGIN_DIR`, `MYSQL_DEFAULT_AUTH`, `MARIADB_OPT_SSL_FP`, `MARIADB_OPT_SSL_FP_LIST`, `MARIADB_OPT_TLS_PASSPHRASE`, `MARIADB_OPT_TLS_VERSION`, `MYSQL_OPT_BIND`, `MYSQL_OPT_CONNECT_ATTR_DELETE`, `MYSQL_OPT_CONNECT_ATTR_ADD`, `MARIADB_OPT_CONNECTION_HANDLER`, `MYSQL_SERVER_PUBLIC_KEY`, `MARIADB_OPT_RESTRICTED_AUTH`
@@ -34,6 +34,9 @@ Enable or disable TLS. This option can be used to enable TLS without having to p
 Command(s) which will be executed when connecting and reconnecting to the server.
 * `MYSQL_OPT_COMPRESS`\
 Use the compressed protocol for client server communication. If the server doesn't support compressed protocol, the default protocol will be used.
+* `MYSQL_OPT_ZSTD_COMPRESSION_LEVEL` \
+The compression level to use for connections to the server that use the zstd compression algorithm. The acceptable levels range from 1 to 22.
+Added in versions 3.3.14 and 3.4.4.
 * `MYSQL_OPT_CONNECT_TIMEOUT`\
 Connect timeout in seconds. This value will be passed as an unsigned ##int## parameter.
 * `MYSQL_OPT_LOCAL_INFILE`\
@@ -129,7 +132,7 @@ Note: Specifying a callback function overwrites the internal session tracking fu
 
 An example can be found in unittest/libmariadb/connection.c (test_status_callback)
 
-Addid in version 3.3.2
+Added in version 3.3.2
 
 * `MARIADB_OPT_SKIP_READ_RESPONSE` \
 Don't read response packets in binary protocol.
