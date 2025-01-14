@@ -169,7 +169,7 @@ Enable (or disable) the verification of the host name against common name (CN) o
 * `MYSQL_SERVER_PUBLIC_KEY`\
 Specifies the name of the file which contains the RSA public key of the database server. The format of this file must be in PEM format. This option is used by the caching_sha2_password plugin and was added in Connector/C 3.1.0
 * `MARIADB_OPT_TLS_CIPHER_STRENGTH`\
-This option is not in use anymore.
+This option is deprecated and not in use anymore.
 * `MARIADB_OPT_RESTRICTED_AUTH`\
 Specifies one or more comma separated authentication plugins which are allowed for authentication. If the database server asks for an authentication plugin not listed in this option, MariaDB Connector/C will return an error.
 This option was added in MariaDB Connector/C 3.3.0
