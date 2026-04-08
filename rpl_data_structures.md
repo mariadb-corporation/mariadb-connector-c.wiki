@@ -13,7 +13,7 @@ typedef struct {
 
 ### MARIADB_TIMESTAMP
 
-`MARIADB_TIMESTAMP` is used to store timestamp for MYSQL_TYPE_TIMESTAMP and MYSQL_TYPE_TIMESTAMP2.
+MARIADB_TIMESTAMP` is used to store timestamp for MYSQL_TYPE_TIMESTAMP and MYSQL_TYPE_TIMESTAMP2.
 ```C
 typedef struct {
   uint32_t second;
