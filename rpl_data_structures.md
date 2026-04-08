@@ -19,7 +19,7 @@ typedef struct {
   uint32_t second;
   uint32_r second_part;
 } MARIADB_STRING;
-```C
+```
 
 History: Added in version 3.3.19 and 3.4.9
 
