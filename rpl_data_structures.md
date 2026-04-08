@@ -11,6 +11,17 @@ typedef struct {
 } MARIADB_STRING;
 ```
 
+### MARIADB_TIMESTAMP
+
+`MARIADB_TIMESTAMP` is used to store timestamp for MYSQL_TYPE_TIMESTAMP and MYSQL_TYPE_TIMESTAMP2.
+```C
+typedef struct {
+  uint32_t second;
+  uint32_r second_part;
+} MARIADB_STRING;
+```.
+History: Added in version 3.3.19 and 3.4.9
+
 ### MARIADB_GTID
 `MARIADB_GTID` is used to store the global transaction id. The global transaction id is defined by three numbers:
 The domain id, the server id and the sequence number.
